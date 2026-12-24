@@ -1,0 +1,3104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="sticker">
+  <title>Xưởng Giáng Sinh Unit 7: Television — Lớp 6 Cô Ms Thảo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <style>
+    :root {
+      color-scheme: dark;
+
+      /* Page and surfaces (Christmas Pine-Night adaptation of Sticker) */
+      --background: #0e1c24;
+      --surface-container-low: #162934;
+      --surface-container: #1e3542;
+      --surface-container-high: #274454;
+
+      /* Ink */
+      --on-surface: #f7f4ee;
+      --on-surface-variant: #c3d5df;
+
+      /* Rules & controls */
+      --outline: #5f7f91;
+      --outline-variant: #2f4e5e;
+
+      /* Festive Accents */
+      --primary: #d1263b;
+      --on-primary: #ffffff;
+      --primary-text: #ff7a8a;
+      --primary-container: #471922;
+      --on-primary-container: #ffd9de;
+
+      --secondary: #1e7a4f;
+      --on-secondary: #ffffff;
+      --secondary-text: #5be0a0;
+      --secondary-container: #133e2b;
+      --on-secondary-container: #c5f7de;
+
+      --tertiary: #f5b841;
+      --on-tertiary: #1f1604;
+      --tertiary-container: #3d2e10;
+      --on-tertiary-container: #ffe7a8;
+
+      --frost: #5cc4f5;
+      --frost-container: #16394d;
+
+      /* Semantic */
+      --positive: #5be0a0;
+      --positive-container: #133e2b;
+      --warning: #f5b841;
+      --error: #ff7b7b;
+      --on-error: #2b0909;
+      --error-container: #47191e;
+      --focus: #f5b841;
+
+      /* Data series */
+      --data-1: #d1263b;
+      --data-2: #1e7a4f;
+      --data-3: #f5b841;
+      --data-4: #5cc4f5;
+      --data-context: #476475;
+
+      /* Fonts */
+      --font-headline: 'Be Vietnam Pro', 'Noto Sans', sans-serif;
+      --font-body: 'Be Vietnam Pro', 'Noto Sans', sans-serif;
+      --font-label: 'JetBrains Mono', 'Be Vietnam Pro', monospace;
+
+      /* Shape */
+      --rounded: 1.25rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+
+      /* Tinted Shadows & Effects */
+      --shadow-berry: 0 6px 20px rgb(209 38 59 / 0.34);
+      --shadow-berry-deep: 0 12px 30px rgb(209 38 59 / 0.48);
+      --shadow-pine: 0 6px 20px rgb(30 122 79 / 0.34);
+      --shadow-pine-deep: 0 12px 30px rgb(30 122 79 / 0.46);
+      --shadow-gold: 0 6px 20px rgb(245 184 65 / 0.28);
+      --shadow-frost: 0 6px 20px rgb(92 196 245 / 0.26);
+      --shadow-card: 0 10px 28px rgb(6 14 20 / 0.42);
+      --pop-scale: scale(1.03);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.65rem, 1.25rem + 1.5vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Snowfall canvas */
+    #snow-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: var(--space-lg) var(--space-md) var(--space-2xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .app-shell * { min-width: 0; }
+
+    /* Hero Banner */
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg) var(--space-xl);
+      box-shadow: var(--shadow-berry);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: var(--space-lg);
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: var(--space-sm);
+    }
+
+    .display-title {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+    .display-title em {
+      font-style: normal;
+      color: var(--primary-text);
+    }
+
+    .hero-subtitle {
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface-variant);
+      max-width: 60ch;
+    }
+
+    .hero-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: flex-end;
+    }
+
+    .student-field {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      padding-left: var(--space-sm);
+    }
+
+    .pill-input {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded-full);
+      padding: 0.55rem 1.1rem;
+      min-height: 44px;
+      transition: border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .pill-input::placeholder {
+      color: var(--outline);
+    }
+    .pill-input:focus {
+      border-color: var(--tertiary);
+      outline: none;
+      box-shadow: 0 0 0 3px var(--tertiary-container);
+    }
+
+    .hero-stats {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--shadow-gold);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .stat-label {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-weight: 600;
+    }
+    .stat-value {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--tertiary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--secondary-text);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    /* Buttons & Badges */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0.55rem 1.25rem;
+      border-radius: var(--rounded-full);
+      border: 2px solid transparent;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover:not(:disabled) {
+      transform: var(--pop-scale);
+    }
+    .btn:active:not(:disabled) {
+      transform: scale(0.97);
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-berry);
+    }
+    .btn-primary:hover:not(:disabled) {
+      box-shadow: var(--shadow-berry-deep);
+    }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: var(--shadow-pine);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      box-shadow: var(--shadow-pine-deep);
+    }
+
+    .btn-gold {
+      background: var(--tertiary);
+      color: var(--on-tertiary);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .btn-ghost {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border-color: var(--outline);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+
+    .btn-toggle-on {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border-color: var(--secondary-text);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.28rem 0.85rem;
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .badge-berry {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .badge-pine {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+    }
+    .badge-gold {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .badge-frost {
+      background: var(--frost-container);
+      color: var(--frost);
+    }
+
+    /* Journey Stepper (5 Stages) */
+    .stage-nav {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .stage-pill {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+      padding: var(--space-md);
+      min-height: 74px;
+      border-radius: var(--rounded);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      cursor: pointer;
+      text-align: left;
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .stage-pill:hover:not(:disabled) {
+      transform: var(--lift);
+      box-shadow: var(--shadow-frost);
+    }
+    .stage-pill.is-active {
+      background: var(--surface-container);
+      border-color: var(--tertiary);
+      box-shadow: var(--shadow-gold);
+    }
+    .stage-pill.is-done {
+      border-color: var(--secondary-text);
+      box-shadow: var(--shadow-pine);
+    }
+    .stage-pill.is-locked {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+    .stage-pill-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .stage-pill-title {
+      font-weight: 800;
+      font-size: 0.92rem;
+      line-height: 1.25;
+    }
+
+    /* Cards & Stage Workspace */
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg) var(--space-xl);
+      box-shadow: var(--shadow-card);
+    }
+    .card-berry { box-shadow: var(--shadow-berry); }
+    .card-pine { box-shadow: var(--shadow-pine); }
+    .card-frost { box-shadow: var(--shadow-frost); }
+    .card-gold { box-shadow: var(--shadow-gold); }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      margin: 0;
+      line-height: 1.2;
+    }
+    .section-desc {
+      margin: var(--space-xs) 0 0;
+      color: var(--on-surface-variant);
+    }
+
+    /* Segmented sub-tabs inside stages */
+    .segmented {
+      display: inline-flex;
+      background: var(--surface-container);
+      padding: 0.3rem;
+      border-radius: var(--rounded-full);
+      gap: 0.3rem;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      min-height: 40px;
+      padding: 0.45rem 1.15rem;
+      border-radius: var(--rounded-full);
+      border: none;
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-in-out), color var(--dur-short) var(--ease-in-out), transform var(--dur-short) var(--ease-bounce);
+    }
+    .seg-btn:hover {
+      color: var(--on-surface);
+    }
+    .seg-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-berry);
+    }
+
+    /* Vocabulary Flashcard & Grid */
+    .vocab-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: var(--space-lg);
+    }
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .chip {
+      min-height: 40px;
+      padding: 0.4rem 1rem;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-weight: 700;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .chip:hover { transform: var(--pop-scale); color: var(--on-surface); }
+    .chip.is-active {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+      box-shadow: var(--shadow-pine);
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .vocab-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      box-shadow: var(--shadow-frost);
+      transition: transform var(--dur-short) var(--ease-bounce);
+    }
+    .vocab-card:nth-child(3n+2) { box-shadow: var(--shadow-pine); }
+    .vocab-card:nth-child(3n+3) { box-shadow: var(--shadow-berry); }
+    .vocab-card:hover { transform: var(--lift); }
+
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .vocab-word {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .vocab-pos {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      background: var(--tertiary-container);
+      padding: 0.15rem 0.55rem;
+      border-radius: var(--rounded-full);
+    }
+    .vocab-ipa {
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      color: var(--frost);
+    }
+    .vocab-meaning {
+      color: var(--on-surface-variant);
+      font-weight: 600;
+      margin: 0;
+    }
+    .speak-mini {
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), border-color var(--dur-short) var(--ease-out);
+    }
+    .speak-mini:hover {
+      transform: var(--pop-scale);
+      border-color: var(--tertiary);
+      color: var(--tertiary);
+    }
+
+    /* Quiz / Exercise Arena */
+    .quiz-arena {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .quiz-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .question-dots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .q-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--rounded-full);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--surface-container-high);
+      color: var(--on-surface-variant);
+    }
+    .q-dot.is-current {
+      background: var(--tertiary);
+      color: var(--on-tertiary);
+      transform: scale(1.1);
+    }
+    .q-dot.is-passed {
+      background: var(--secondary);
+      color: var(--on-secondary);
+    }
+
+    .question-box {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .question-prompt {
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .question-prompt u {
+      text-decoration-thickness: 3px;
+      text-underline-offset: 4px;
+      color: var(--tertiary);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .option-btn {
+      min-height: 52px;
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 700;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: var(--pop-scale);
+      border-color: var(--tertiary);
+    }
+    .option-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-secondary-container);
+      box-shadow: var(--shadow-pine);
+    }
+    .option-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-primary-container);
+    }
+    .option-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-high);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-label);
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    /* Text-input exercises */
+    .answer-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: flex-end;
+    }
+    .answer-input-wrap {
+      flex: 1 1 280px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .word-token {
+      min-height: 36px;
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--rounded-full);
+      border: 1.5px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    .word-token:hover {
+      border-color: var(--tertiary);
+      color: var(--tertiary);
+    }
+
+    /* Feedback banner */
+    .feedback-box {
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: none;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+    .feedback-box.is-visible { display: flex; }
+    .feedback-box.is-success {
+      background: var(--positive-container);
+      color: var(--on-secondary-container);
+      border: 2px solid var(--positive);
+    }
+    .feedback-box.is-error {
+      background: var(--error-container);
+      color: var(--on-primary-container);
+      border: 2px solid var(--error);
+    }
+
+    .quiz-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Microphone Pronunciation Studio */
+    .mic-studio {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+      box-shadow: var(--shadow-berry);
+    }
+    .target-word-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-md) var(--space-lg);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+    }
+    .target-word-big {
+      font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+      font-weight: 900;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    #mic-visualizer {
+      width: 100%;
+      height: 72px;
+      min-height: 72px;
+      background: var(--background);
+      border-radius: var(--rounded);
+      display: block;
+    }
+    .mic-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    /* Grammar Reference Cards */
+    .grammar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .grammar-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--shadow-gold);
+    }
+    .grammar-card h3 {
+      margin: 0 0 var(--space-xs);
+      font-size: 1.1rem;
+      color: var(--tertiary);
+    }
+    .grammar-card p {
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface-variant);
+      font-size: 0.92rem;
+    }
+    .grammar-example {
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+    }
+
+    /* Table for Wh-words */
+    .ref-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .ref-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--tertiary);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .ref-table td {
+      padding: var(--space-sm) var(--space-md);
+      color: var(--on-surface-variant);
+    }
+    .ref-table tbody tr:nth-child(odd) {
+      background: var(--surface-container-low);
+    }
+    .ref-table td:first-child {
+      font-weight: 800;
+      color: var(--secondary-text);
+    }
+
+    /* Certificate Stage */
+    .certificate-card {
+      background: var(--surface-container-low);
+      border: 3px solid var(--tertiary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-gold);
+      display: grid;
+      gap: var(--space-lg);
+      text-align: center;
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .cert-stat {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .cert-stat-num {
+      font-family: var(--font-label);
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--secondary-text);
+    }
+
+    .is-hidden { display: none !important; }
+
+    @media (max-width: 820px) {
+      .hero-panel {
+        grid-template-columns: 1fr;
+        padding: var(--space-lg);
+      }
+      .stage-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .app-shell {
+        padding: var(--space-md) var(--space-sm) var(--space-xl);
+      }
+      .card {
+        padding: var(--space-md);
+      }
+      .stage-nav {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <main class="app-shell">
+    <!-- Hero Header -->
+    <header class="hero-panel">
+      <div>
+        <div class="hero-kicker">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L14.5 8.5L21 9.2L16 13.8L17.5 20.5L12 17L6.5 20.5L8 13.8L3 9.2L9.5 8.5L12 2Z" fill="var(--tertiary)"/>
+          </svg>
+          <span>GIÁNG SINH AN LÀNH · LỚP 6 · CÔ MS THẢO</span>
+        </div>
+        <h1 class="display-title">Xưởng Giáng Sinh <em>Unit 7: Television</em></h1>
+        <p class="hero-subtitle">
+          Ôn tập từ vựng, thử thách phát âm /θ/ &amp; /ð/ bằng micro, và chinh phục bài tập chuyên sâu về liên từ (and, but, so) cùng từ để hỏi (Wh-questions). Trả lời đúng từng câu để mở khóa chặng tiếp theo nhé!
+        </p>
+        <div class="hero-controls">
+          <div class="student-field">
+            <label class="field-label" for="student-name-input">Tên học sinh</label>
+            <input type="text" id="student-name-input" class="pill-input" placeholder="Nhập tên của em…" oninput="handleNameChange(this.value)">
+          </div>
+          <button type="button" id="sound-toggle-btn" class="btn btn-toggle-on" onclick="toggleSound()">
+            <i data-lucide="volume-2" aria-hidden="true"></i>
+            <span id="sound-toggle-label">Âm thanh: BẬT</span>
+          </button>
+          <button type="button" id="snow-toggle-btn" class="btn btn-ghost" onclick="toggleSnow()">
+            <i data-lucide="snowflake" aria-hidden="true"></i>
+            <span id="snow-toggle-label">Tuyết rơi: BẬT</span>
+          </button>
+          <button type="button" id="reset-all-btn" class="btn btn-ghost" onclick="handleResetProgress(this)">
+            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+            <span>Làm lại từ đầu</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-stats" aria-label="Tiến độ học tập">
+        <div class="stat-row">
+          <span class="stat-label">NGÔI SAO GIÁNG SINH</span>
+          <span class="stat-value" id="total-stars-display">0 / 58 ★</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="overall-progress-bar"></div>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">TRẠNG THÁI MỞ KHÓA</span>
+          <span class="badge badge-gold" id="unlocked-badge">Chặng 1 / 5</span>
+        </div>
+        <p class="section-desc" id="progress-hint-text" style="font-size: 0.85rem; margin: 0;">
+          Hoàn thành 10 câu Từ vựng để rung chuông mở khóa Thử thách Phát âm!
+        </p>
+      </aside>
+    </header>
+
+    <!-- 5-Stage Navigation Stepper -->
+    <nav class="stage-nav" aria-label="Lộ trình 5 chặng học tập">
+      <button type="button" class="stage-pill is-active" id="nav-stage-1" onclick="selectStage(1)">
+        <span class="stage-pill-top">
+          <span>CHẶNG 1</span>
+          <span id="nav-status-1">Đang học</span>
+        </span>
+        <span class="stage-pill-title">Từ vựng Unit 7</span>
+      </button>
+
+      <button type="button" class="stage-pill is-locked" id="nav-stage-2" onclick="selectStage(2)">
+        <span class="stage-pill-top">
+          <span>CHẶNG 2</span>
+          <span id="nav-status-2">🔒 Khóa</span>
+        </span>
+        <span class="stage-pill-title">Phát âm &amp; Micro</span>
+      </button>
+
+      <button type="button" class="stage-pill is-locked" id="nav-stage-3" onclick="selectStage(3)">
+        <span class="stage-pill-top">
+          <span>CHẶNG 3</span>
+          <span id="nav-status-3">🔒 Khóa</span>
+        </span>
+        <span class="stage-pill-title">Liên từ (and, but, so)</span>
+      </button>
+
+      <button type="button" class="stage-pill is-locked" id="nav-stage-4" onclick="selectStage(4)">
+        <span class="stage-pill-top">
+          <span>CHẶNG 4</span>
+          <span id="nav-status-4">🔒 Khóa</span>
+        </span>
+        <span class="stage-pill-title">Từ để hỏi (Wh-words)</span>
+      </button>
+
+      <button type="button" class="stage-pill is-locked" id="nav-stage-5" onclick="selectStage(5)">
+        <span class="stage-pill-top">
+          <span>CHẶNG 5</span>
+          <span id="nav-status-5">🔒 Khóa</span>
+        </span>
+        <span class="stage-pill-title">Thiệp Chứng nhận</span>
+      </button>
+    </nav>
+
+    <!-- STAGE 1: VOCABULARY -->
+    <section id="stage-1" class="card card-frost">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-frost">CHẶNG 1 · 38 TỪ VỰNG + 10 CÂU VƯỢT ẢI</span>
+          <h2 class="section-title">Ôn tập &amp; Luyện tập Từ vựng Television</h2>
+          <p class="section-desc">Nghe phát âm chuẩn, ôn lại nghĩa tiếng Việt, sau đó hoàn thành đúng cả 10 câu hỏi để mở khóa Chặng 2.</p>
+        </div>
+        <div class="segmented" role="tablist" aria-label="Chế độ Từ vựng">
+          <button type="button" class="seg-btn is-active" id="vocab-tab-study" onclick="switchVocabTab('study')">1. Sổ tay Từ vựng (38)</button>
+          <button type="button" class="seg-btn" id="vocab-tab-quiz" onclick="switchVocabTab('quiz')">2. Bài tập Vượt ải (10 câu)</button>
+        </div>
+      </div>
+
+      <!-- Vocab Study Panel -->
+      <div id="vocab-study-panel">
+        <div class="vocab-toolbar">
+          <div class="filter-chips" role="group" aria-label="Lọc theo từ loại">
+            <button type="button" class="chip is-active" onclick="filterVocab('all', this)">Tất cả (38)</button>
+            <button type="button" class="chip" onclick="filterVocab('n', this)">Danh từ (n)</button>
+            <button type="button" class="chip" onclick="filterVocab('v', this)">Động từ (v)</button>
+            <button type="button" class="chip" onclick="filterVocab('adj', this)">Tính từ (adj)</button>
+          </div>
+          <div class="student-field" style="min-width: 240px;">
+            <label class="field-label" for="vocab-search-input">Tìm nhanh từ vựng</label>
+            <input type="text" id="vocab-search-input" class="pill-input" placeholder="Ví dụ: cartoon, khán giả…" oninput="searchVocab(this.value)">
+          </div>
+        </div>
+        <div class="vocab-grid" id="vocab-grid"></div>
+        <div style="margin-top: var(--space-lg); display: flex; justify-content: flex-end;">
+          <button type="button" class="btn btn-primary" onclick="switchVocabTab('quiz')">
+            <span>Bắt đầu làm Bài tập Từ vựng</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Vocab Quiz Panel -->
+      <div id="vocab-quiz-panel" class="is-hidden">
+        <div class="quiz-arena" id="vocab-quiz-arena"></div>
+      </div>
+    </section>
+
+    <!-- STAGE 2: PRONUNCIATION + MICROPHONE -->
+    <section id="stage-2" class="card card-berry is-hidden">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-berry">CHẶNG 2 · PHÁT ÂM /θ/ &amp; /ð/</span>
+          <h2 class="section-title">Thử thách Micro &amp; Phân biệt Âm</h2>
+          <p class="section-desc">Đọc to rõ từng từ qua micro để máy chấm phát âm, sau đó hoàn thành phần trắc nghiệm âm /θ/ và /ð/.</p>
+        </div>
+        <div class="segmented" role="tablist" aria-label="Chế độ Phát âm">
+          <button type="button" class="seg-btn is-active" id="pron-tab-mic" onclick="switchPronTab('mic')">1. Thu âm Micro (8 từ)</button>
+          <button type="button" class="seg-btn" id="pron-tab-quiz" onclick="switchPronTab('quiz')">2. Bài tập Âm &amp; Trọng âm (8 câu)</button>
+        </div>
+      </div>
+
+      <!-- Grammar/Phonetics Quick Guide -->
+      <div class="grammar-grid">
+        <div class="grammar-card">
+          <h3>Phụ âm vô thanh /θ/ ("th")</h3>
+          <p>Đặt nhẹ đầu lưỡi giữa hai hàm răng và thổi luồng hơi nhẹ (cổ họng không rung). Gặp ở đầu/giữa/cuối từ, danh từ từ tính từ (width, depth), số thứ tự (fourth, fifth).</p>
+          <div class="grammar-example">think /θɪŋk/ · thing /θɪŋ/ · fourth /fɔːθ/ · author /ˈɔːθər/</div>
+        </div>
+        <div class="grammar-card">
+          <h3>Phụ âm hữu thanh /ð/ ("th")</h3>
+          <p>Đặt đầu lưỡi giữa hai hàm răng và làm rung dây thanh quản. Thường gặp ở đại từ, từ chỉ định, từ gia đình và thời tiết.</p>
+          <div class="grammar-example">they /ðeɪ/ · father /ˈfɑːðər/ · weather /ˈweðər/ · brother /ˈbrʌðər/</div>
+        </div>
+      </div>
+
+      <!-- 2A: Microphone Challenge -->
+      <div id="pron-mic-panel">
+        <div class="mic-studio" id="mic-studio-container"></div>
+      </div>
+
+      <!-- 2B: Phonetics Quiz -->
+      <div id="pron-quiz-panel" class="is-hidden">
+        <div class="quiz-arena" id="pron-quiz-arena"></div>
+      </div>
+    </section>
+
+    <!-- STAGE 3: CONJUNCTIONS (and, but, so) -->
+    <section id="stage-3" class="card card-pine is-hidden">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-pine">CHẶNG 3 · THỰC HÀNH CHUYÊN SÂU</span>
+          <h2 class="section-title">Liên từ nối câu: <em>and, but, so</em></h2>
+          <p class="section-desc">16 câu hỏi từ nhận diện, sửa lỗi sai đến viết lại câu hoàn chỉnh. Phải trả lời đúng mới qua câu tiếp theo!</p>
+        </div>
+        <button type="button" class="btn btn-ghost" onclick="toggleTheory('conj-theory')">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Xem/Ẩn Ghi chú Ngữ pháp</span>
+        </button>
+      </div>
+
+      <div id="conj-theory" class="grammar-grid">
+        <div class="grammar-card">
+          <h3>1. AND (và)</h3>
+          <p>Dùng để thêm thông tin bổ sung, tương đồng vào câu nói.</p>
+          <div class="grammar-example">My brother <strong>and</strong> I play football.</div>
+        </div>
+        <div class="grammar-card">
+          <h3>2. BUT (nhưng)</h3>
+          <p>Dùng để nối hai thông tin đối ngược, tương phản nhau. (Lưu ý: Không dùng chung Although với but!)</p>
+          <div class="grammar-example">She wants good marks, <strong>but</strong> she doesn't study hard.</div>
+        </div>
+        <div class="grammar-card">
+          <h3>3. SO (nên, vì vậy)</h3>
+          <p>Dùng để chỉ kết quả, hệ quả. <strong>Phía trước "so" luôn có dấu phẩy (,)</strong>.</p>
+          <div class="grammar-example">It's raining<strong>, so</strong> I'll stay at home.</div>
+        </div>
+      </div>
+
+      <div class="quiz-arena" id="conj-quiz-arena"></div>
+    </section>
+
+    <!-- STAGE 4: WH-QUESTION WORDS -->
+    <section id="stage-4" class="card card-gold is-hidden">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-gold">CHẶNG 4 · THỰC HÀNH CHUYÊN SÂU</span>
+          <h2 class="section-title">Từ để hỏi: Wh-question words</h2>
+          <p class="section-desc">16 câu hỏi chuyên sâu: chọn từ hỏi, điền cụm How + adj/adv, sửa lỗi và tự đặt câu hỏi cho phần gạch chân.</p>
+        </div>
+        <button type="button" class="btn btn-ghost" onclick="toggleTheory('wh-theory')">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Xem/Ẩn Bảng Từ để hỏi</span>
+        </button>
+      </div>
+
+      <div id="wh-theory">
+        <div class="grammar-grid">
+          <div class="grammar-card">
+            <h3>Công thức với Động từ thường</h3>
+            <p>Question word + auxiliary (do/does/did/can...) + Subject + Verb...?</p>
+            <div class="grammar-example">What do you eat? / Where did Tom put it?</div>
+          </div>
+          <div class="grammar-card">
+            <h3>Công thức với Động từ "be"</h3>
+            <p>Question word + am / is / are / was / were + Subject...?</p>
+            <div class="grammar-example">Where is Peter? / Who is your favourite MC?</div>
+          </div>
+        </div>
+
+        <div class="ref-table-wrap">
+          <table class="ref-table">
+            <thead>
+              <tr>
+                <th>Từ để hỏi</th>
+                <th>Mục đích hỏi</th>
+                <th>Ví dụ minh họa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Who / Whose</td><td>Người / Chủ sở hữu (của ai)</td><td>Who do you like? / Whose pen is this?</td></tr>
+              <tr><td>Where / When</td><td>Địa điểm / Thời gian</td><td>Where is the bus stop? / When does it start?</td></tr>
+              <tr><td>Why / What / Which</td><td>Lí do / Sự vật / Sự lựa chọn</td><td>Why do you like it? / Which channel do you prefer?</td></tr>
+              <tr><td>How / How often</td><td>Cách thức / Sự thường xuyên</td><td>How does he go to work? / How often do you watch TV?</td></tr>
+              <tr><td>How many / How much</td><td>Số lượng đếm được / Không đếm được &amp; giá</td><td>How many hours? / How much does cable TV cost?</td></tr>
+              <tr><td>How long / How far</td><td>Khoảng thời gian / Khoảng cách</td><td>How long does the programme last? / How far is it?</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="quiz-arena" id="wh-quiz-arena"></div>
+    </section>
+
+    <!-- STAGE 5: CHRISTMAS CERTIFICATE -->
+    <section id="stage-5" class="certificate-card is-hidden">
+      <div>
+        <span class="badge badge-gold">HOÀN THÀNH XUẤT SẮC BÀI TẬP VỀ NHÀ</span>
+        <h2 class="display-title" style="margin-top: var(--space-sm);">Chúc Mừng Giáng Sinh, <em id="cert-student-name">Bạn Nhỏ Lớp 6</em>!</h2>
+        <p class="hero-subtitle" style="margin: 0 auto;">
+          Em đã xuất sắc vượt qua tất cả thử thách Unit 7 (Television) của cô Ms Thảo. Chuông Giáng sinh đã vang lên chúc mừng thành tích tuyệt vời của em!
+        </p>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-stat">
+          <div class="stat-label">CHẶNG 1 · TỪ VỰNG</div>
+          <div class="cert-stat-num">10 / 10 ★</div>
+        </div>
+        <div class="cert-stat">
+          <div class="stat-label">CHẶNG 2 · PHÁT ÂM</div>
+          <div class="cert-stat-num">16 / 16 ★</div>
+        </div>
+        <div class="cert-stat">
+          <div class="stat-label">CHẶNG 3 · LIÊN TỪ</div>
+          <div class="cert-stat-num">16 / 16 ★</div>
+        </div>
+        <div class="cert-stat">
+          <div class="stat-label">CHẶNG 4 · WH-WORDS</div>
+          <div class="cert-stat-num">16 / 16 ★</div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center;">
+        <button type="button" class="btn btn-gold" onclick="playChristmasJingle()">
+          <i data-lucide="bell" aria-hidden="true"></i>
+          <span>Rung chuông Giáng sinh Chúc mừng</span>
+        </button>
+        <button type="button" class="btn btn-secondary" onclick="downloadCertificateReport()">
+          <i data-lucide="download" aria-hidden="true"></i>
+          <span>Tải Phiếu Kết Quả (.txt)</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    /* =========================================================================
+       DATA SOURCES (Grounded strictly in UNIT 7 - G6.docx)
+       ========================================================================= */
+    const VOCAB_LIST = [
+      { word: `adventure`, ipa: `/ədˈven.tʃər/`, pos: `n`, meaning: `cuộc phiêu lưu`, example: `Children love watching adventure films on weekends.` },
+      { word: `announce`, ipa: `/əˈnaʊns/`, pos: `v`, meaning: `thông báo`, example: `They will announce the game show winner tonight.` },
+      { word: `audience`, ipa: `/ˈɔː.di.əns/`, pos: `n`, meaning: `khán giả`, example: `The MC attracts a lot of audiences to his shows.` },
+      { word: `cartoon`, ipa: `/kɑːˈtuːn/`, pos: `n`, meaning: `phim hoạt hình`, example: `Tom and Jerry is a famous cartoon for children.` },
+      { word: `channel`, ipa: `/ˈtʃæn.əl/`, pos: `n`, meaning: `kênh (truyền hình)`, example: `VTV3 is a very popular national channel.` },
+      { word: `character`, ipa: `/ˈkær.ɪk.tər/`, pos: `n`, meaning: `nhân vật`, example: `Mr. Bean is a funny main character.` },
+      { word: `clumsy`, ipa: `/ˈklʌm.zi/`, pos: `adj`, meaning: `vụng về`, example: `That cartoon character is cute but a bit clumsy.` },
+      { word: `comedy`, ipa: `/ˈkɒm.ə.di/`, pos: `n`, meaning: `phim hài`, example: `We are watching a light comedy and laughing happily.` },
+      { word: `cool`, ipa: `/kuːl/`, pos: `adj`, meaning: `dễ thương`, example: `The new TV host looks really cool.` },
+      { word: `cute`, ipa: `/kjuːt/`, pos: `adj`, meaning: `xinh xắn`, example: `Pilchard is Bob's cute little cat.` },
+      { word: `documentary`, ipa: `/ˌdɒk.jʊˈmen.tər.i/`, pos: `n`, meaning: `phim tài liệu`, example: `There is a documentary about life in Antarctica tonight.` },
+      { word: `educate`, ipa: `/ˈed.jʊ.keɪt/`, pos: `v`, meaning: `giáo dục`, example: `Good programmes can educate young viewers.` },
+      { word: `educational`, ipa: `/ˌed.jʊˈkeɪ.ʃən.əl/`, pos: `adj`, meaning: `mang tính giáo dục`, example: `The programme can be both educational and entertaining.` },
+      { word: `entertain`, ipa: `/en.təˈteɪn/`, pos: `v`, meaning: `giải trí`, example: `Comedies and game shows entertain people after work.` },
+      { word: `event`, ipa: `/ɪˈvent/`, pos: `n`, meaning: `sự kiện`, example: `My father likes watching sporting events on VTV3.` },
+      { word: `fact`, ipa: `/fækt/`, pos: `n`, meaning: `thực tế, sự thật hiển nhiên`, example: `Documentaries teach us many interesting facts.` },
+      { word: `fair`, ipa: `/feər/`, pos: `n`, meaning: `hội chợ, chợ phiên`, example: `The TV reporter filmed a colourful local fair.` },
+      { word: `funny`, ipa: `/ˈfʌn.i/`, pos: `adj`, meaning: `hài hước`, example: `Children love animated films because they are so funny.` },
+      { word: `game show`, ipa: `/ˈgeɪm ʃəʊ/`, pos: `n`, meaning: `buổi truyền hình giải trí`, example: `My family enjoys watching game shows together.` },
+      { word: `human`, ipa: `/ˈhjuː.mən/`, pos: `adj`, meaning: `thuộc về con người`, example: `This series explores human life and nature.` },
+      { word: `local`, ipa: `/ˈləʊ.kəl/`, pos: `adj`, meaning: `mang tính địa phương`, example: `How many programmes does the local television have?` },
+      { word: `main`, ipa: `/meɪn/`, pos: `adj`, meaning: `chính yếu, chủ đạo`, example: `Who is the main character in that film?` },
+      { word: `manner`, ipa: `/ˈmæn.ər/`, pos: `n`, meaning: `tác phong, phong cách`, example: `The newsreader speaks in a calm and polite manner.` },
+      { word: `MC`, ipa: `/ˌemˈsiː/`, pos: `n`, meaning: `người dẫn chương trình`, example: `Lai Van Sam is one of the most famous MCs in Viet Nam.` },
+      { word: `musical`, ipa: `/ˈmjuː.zɪ.kəl/`, pos: `n`, meaning: `buổi biểu diễn văn nghệ`, example: `Tonight's musical on TV celebrates Christmas.` },
+      { word: `national`, ipa: `/ˈnæʃ.ən.əl/`, pos: `adj`, meaning: `thuộc về quốc gia`, example: `VTV is a national TV channel in Viet Nam.` },
+      { word: `newsreader`, ipa: `/njuːzˈriː.dər/`, pos: `n`, meaning: `người đọc bản tin trên đài, truyền hình`, example: `That newsreader usually gets to work by bus.` },
+      { word: `pig racing`, ipa: `/pɪg ˈreɪ.sɪŋ/`, pos: `n`, meaning: `đua lợn`, example: `The children laughed at the funny pig racing on TV.` },
+      { word: `programme`, ipa: `/ˈprəʊ.græm/`, pos: `n`, meaning: `chương trình`, example: `What is your favourite TV programme?` },
+      { word: `reason`, ipa: `/ˈriː.zən/`, pos: `n`, meaning: `nguyên nhân`, example: `Tell me the reason why you like wildlife shows.` },
+      { word: `remote control`, ipa: `/rɪˈməʊt kənˈtrəʊl/`, pos: `n`, meaning: `điều khiển (TV) từ xa`, example: `Tom put the remote control on the bookshelf.` },
+      { word: `reporter`, ipa: `/rɪˈpɔː.tər/`, pos: `n`, meaning: `phóng viên`, example: `The reporter is giving live news from the city.` },
+      { word: `schedule`, ipa: `/ˈʃed.juːl/`, pos: `n`, meaning: `chương trình, lịch trình`, example: `Check the TV schedule to see when the movie starts.` },
+      { word: `series`, ipa: `/ˈsɪə.riːz/`, pos: `n`, meaning: `phim dài kì trên truyền hình`, example: `It is part of a series on living in strange places.` },
+      { word: `stupid`, ipa: `/ˈstjuː.pɪd/`, pos: `adj`, meaning: `đần độn, ngớ ngẩn`, example: `Don't watch stupid programmes all day.` },
+      { word: `universe`, ipa: `/ˈjuː.ni.vɜːs/`, pos: `n`, meaning: `vũ trụ`, example: `The science programme shows amazing facts about the universe.` },
+      { word: `viewer`, ipa: `/ˈvjuː.ər/`, pos: `n`, meaning: `người xem (TV)`, example: `TV viewers can join in some game shows by email.` },
+      { word: `weatherman`, ipa: `/ˈweð.ə.mæn/`, pos: `n`, meaning: `người thông báo tin thời tiết trên đài hoặc TV`, example: `What is the new weatherman's name?` }
+    ];
+
+    const VOCAB_QUIZ = [
+      {
+        type: `mcq`,
+        prompt: `The programme can be both _________ and entertaining.`,
+        options: [`educated`, `education`, `educational`, `educate`],
+        answer: 2,
+        hint: `Sau "both ... and" cần hai tính từ song song với "entertaining".`,
+        explain: `"Educational" (mang tính giáo dục) là tính từ đi song song với "entertaining".`
+      },
+      {
+        type: `mcq`,
+        prompt: `Yes, there's a very interesting _________ about life in Antarctica.`,
+        options: [`news`, `documentary`, `service`, `cartoons`],
+        answer: 1,
+        hint: `Chương trình kể về đời sống thực tế ở Nam Cực là phim tài liệu.`,
+        explain: `"Documentary" nghĩa là phim tài liệu, phù hợp với "about life in Antarctica".`
+      },
+      {
+        type: `mcq`,
+        prompt: `VTV is a _________ TV channel in Viet Nam. It attracts millions of TV viewers.`,
+        options: [`national`, `international`, `local`, `wide`],
+        answer: 0,
+        hint: `VTV là Đài Truyền hình Việt Nam phủ sóng toàn quốc.`,
+        explain: `"National" nghĩa là thuộc về quốc gia.`
+      },
+      {
+        type: `mcq`,
+        prompt: `TV _________ can join in some game shows through telephones or by emails.`,
+        options: [`weathermen`, `people`, `viewers`, `newsreaders`],
+        answer: 2,
+        hint: `Người xem truyền hình có thể tham gia trò chơi qua điện thoại hoặc email.`,
+        explain: `"TV viewers" là khán giả / người xem truyền hình.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Where is the new _________ that I bought last week? I want to change the channel.`,
+        options: [`schedule`, `remote control`, `character`, `audience`],
+        answer: 1,
+        hint: `Thiết bị dùng để chuyển kênh TV từ xa là gì nhỉ?`,
+        explain: `"Remote control" nghĩa là chiếc điều khiển TV từ xa.`
+      },
+      {
+        type: `mcq`,
+        prompt: `My father likes watching sports _________ on VTV3.`,
+        options: [`channels`, `events`, `athletes`, `matches`],
+        answer: 1,
+        hint: `Cụm từ cố định trong bài Unit 7: "sports _______" (sự kiện thể thao).`,
+        explain: `"Sports events" (các sự kiện thể thao) — xem câu mẫu E.II.8 & C.II.9.`
+      },
+      {
+        type: `mcq`,
+        prompt: `That _________ usually gets to work by bus before reading the 7 p.m. news.`,
+        options: [`newsreader`, `pig racing`, `comedy`, `adventure`],
+        answer: 0,
+        hint: `Người đọc bản tin trên truyền hình được gọi là gì?`,
+        explain: `"Newsreader" là người đọc bản tin trên đài hoặc truyền hình.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Mr. Bean always makes us laugh. The main character is so _________.`,
+        options: [`clumsy`, `stupid`, `funny`, `local`],
+        answer: 2,
+        hint: `"Makes us laugh" (làm chúng ta cười) -> tính từ mô tả sự hài hước.`,
+        explain: `"Funny" nghĩa là hài hước, buồn cười.`
+      },
+      {
+        type: `mcq`,
+        prompt: `That's a _________ isn't it? I think I saw that programme two weeks ago.`,
+        options: [`second`, `copy`, `repeat`, `series`],
+        answer: 2,
+        hint: `Chương trình đã từng phát sóng 2 tuần trước nay chiếu lại gọi là gì?`,
+        explain: `"A repeat" trong truyền hình nghĩa là chương trình phát lại.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Từ "schedule" trong Unit 7 có nghĩa tiếng Việt là gì?`,
+        options: [`buổi biểu diễn văn nghệ`, `chương trình, lịch trình`, `cuộc phiêu lưu`, `nguyên nhân`],
+        answer: 1,
+        hint: `Nhớ lại bảng từ vựng: schedule /ˈʃed.juːl/ (n).`,
+        explain: `"Schedule" nghĩa là chương trình, lịch trình phát sóng.`
+      }
+    ];
+
+    const PRON_MIC_WORDS = [
+      {
+        word: `think`,
+        ipa: `/θɪŋk/`,
+        sound: `/θ/`,
+        soundLabel: `Âm /θ/ (vô thanh)`,
+        meaning: `nghĩ, suy nghĩ`,
+        tip: `Đặt nhẹ đầu lưỡi giữa hai hàm răng và thổi hơi nhẹ (không rung cổ họng).`,
+        accept: [`think`, `sink`, `thing`]
+      },
+      {
+        word: `weather`,
+        ipa: `/ˈweð.ər/`,
+        sound: `/ð/`,
+        soundLabel: `Âm /ð/ (hữu thanh)`,
+        meaning: `thời tiết`,
+        tip: `Đặt đầu lưỡi giữa hai hàm răng và rung thanh quản khi đọc âm "th".`,
+        accept: [`weather`, `whether`]
+      },
+      {
+        word: `fourth`,
+        ipa: `/fɔːθ/`,
+        sound: `/θ/`,
+        soundLabel: `Âm /θ/ (vô thanh)`,
+        meaning: `thứ tư (số thứ tự)`,
+        tip: `Nhấn rõ âm /θ/ ở cuối từ khi thổi hơi nhẹ.`,
+        accept: [`fourth`, `4th`, `forth`, `force`]
+      },
+      {
+        word: `father`,
+        ipa: `/ˈfɑː.ðər/`,
+        sound: `/ð/`,
+        soundLabel: `Âm /ð/ (hữu thanh)`,
+        meaning: `bố, cha`,
+        tip: `Âm "th" ở giữa đọc hữu thanh /ð/ kèm rung cổ họng.`,
+        accept: [`father`, `farther`]
+      },
+      {
+        word: `birthday`,
+        ipa: `/ˈbɜːθ.deɪ/`,
+        sound: `/θ/`,
+        soundLabel: `Âm /θ/ (vô thanh)`,
+        meaning: `ngày sinh nhật`,
+        tip: `Thổi nhẹ âm /θ/ trước khi chuyển sang âm /d/.`,
+        accept: [`birthday`]
+      },
+      {
+        word: `brother`,
+        ipa: `/ˈbrʌð.ər/`,
+        sound: `/ð/`,
+        soundLabel: `Âm /ð/ (hữu thanh)`,
+        meaning: `anh / em trai`,
+        tip: `Rung nhẹ thanh quản ở âm /ð/ giữa từ.`,
+        accept: [`brother`]
+      },
+      {
+        word: `theatre`,
+        ipa: `/ˈθɪə.tər/`,
+        sound: `/θ/`,
+        soundLabel: `Âm /θ/ (vô thanh)`,
+        meaning: `nhà hát, rạp hát`,
+        tip: `Bắt đầu bằng luồng hơi nhẹ /θ/, không đọc thành chữ "t" tiếng Việt.`,
+        accept: [`theatre`, `theater`]
+      },
+      {
+        word: `they`,
+        ipa: `/ðeɪ/`,
+        sound: `/ð/`,
+        soundLabel: `Âm /ð/ (hữu thanh)`,
+        meaning: `họ`,
+        tip: `Đặt đầu lưỡi giữa hai răng, rung thanh quản đọc /ðeɪ/.`,
+        accept: [`they`, `day`]
+      }
+    ];
+
+    const PRON_QUIZ = [
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có phần gạch chân ("th") phát âm KHÁC với các từ còn lại:`,
+        options: [`wea<u>th</u>er`, `bro<u>th</u>er`, `brea<u>th</u>e`, `clo<u>th</u>`],
+        answer: 3,
+        hint: `3 từ đọc là /ð/ (hữu thanh), 1 từ danh từ tận cùng đọc là /θ/ (vô thanh).`,
+        explain: `weather, brother, breathe đọc là /ð/; còn "cloth" (vải) đọc là /θ/.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có phần gạch chân ("th") phát âm KHÁC với các từ còn lại:`,
+        options: [`too<u>th</u>`, `ma<u>th</u>s`, `fa<u>th</u>er`, `<u>th</u>ing`],
+        answer: 2,
+        hint: `Chú ý từ chỉ người trong gia đình!`,
+        explain: `tooth, maths, thing đọc là /θ/; còn "father" đọc là /ð/.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có phần gạch chân ("th") phát âm KHÁC với các từ còn lại:`,
+        options: [`<u>th</u>eatre`, `<u>th</u>under`, `<u>th</u>ose`, `<u>th</u>ick`],
+        answer: 2,
+        hint: `Từ chỉ định số nhiều (những cái kia) thường phát âm là /ð/.`,
+        explain: `theatre, thunder, thick đọc là /θ/; còn "those" đọc là /ð/.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có phần gạch chân ("th") phát âm KHÁC với các từ còn lại:`,
+        options: [`bo<u>th</u>`, `tee<u>th</u>`, `smoo<u>th</u>`, `four<u>th</u>`],
+        answer: 2,
+        hint: `Tính từ "smooth" (mịn màng) có đuôi /ð/ đặc biệt.`,
+        explain: `both, teeth, fourth đọc là /θ/; còn "smooth" đọc là /ð/.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có phần gạch chân ("th") phát âm KHÁC với các từ còn lại:`,
+        options: [`<u>th</u>ink`, `<u>th</u>an`, `<u>Th</u>ursday`, `<u>th</u>ird`],
+        answer: 1,
+        hint: `Từ dùng trong câu so sánh hơn đọc là /ð/.`,
+        explain: `think, Thursday, third đọc là /θ/; còn "than" đọc là /ð/.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có TRỌNG ÂM khác với các từ còn lại:`,
+        options: [`programme`, `habit`, `answer`, `compare`],
+        answer: 3,
+        hint: `Động từ 2 âm tiết thường nhấn trọng âm ở âm tiết thứ 2.`,
+        explain: `programme, habit, answer nhấn âm 1; "compare" (/kəmˈpeər/) nhấn âm 2.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có TRỌNG ÂM khác với các từ còn lại:`,
+        options: [`favourite`, `weatherman`, `comedian`, `theatre`],
+        answer: 2,
+        hint: `Danh từ tận cùng bằng "-ian" nhấn trọng âm ngay trước nó.`,
+        explain: `favourite, weatherman, theatre nhấn âm 1; "comedian" (/kəˈmiː.di.ən/) nhấn âm 2.`
+      },
+      {
+        type: `mcq`,
+        prompt: `Chọn từ có TRỌNG ÂM khác với các từ còn lại:`,
+        options: [`broadcast`, `favourite`, `national`, `educational`],
+        answer: 3,
+        hint: `Từ tận cùng bằng "-tion / -tional" nhấn trọng âm ngay trước âm "-tion".`,
+        explain: `broadcast, favourite, national nhấn âm 1; "educational" nhấn âm 3 (/ˌedʒ.ʊˈkeɪ.ʃən.əl/).`
+      }
+    ];
+
+    const CONJ_QUIZ = [
+      // Level 1: MCQ fill-in (1-6)
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `My brother likes football, _________ he watches sports programmes every Sunday.`,
+        options: [`and`, `but`, `so`],
+        answer: 2,
+        hint: `Vế 1 là nguyên nhân (thích bóng đá), vế 2 là kết quả (xem thể thao mỗi Chủ nhật).`,
+        explain: `Dùng "so" (vì vậy) để nối nguyên nhân với kết quả, có dấu phẩy đứng trước.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `I have a lot of homework, _________ I don't watch TV on weekdays.`,
+        options: [`and`, `but`, `so`],
+        answer: 2,
+        hint: `Có rất nhiều bài tập về nhà -> kết quả là không xem TV vào ngày thường.`,
+        explain: `Dùng "so" (nên / vì vậy) để chỉ kết quả.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `I usually watch the news, _________ I watch wildlife programmes, too.`,
+        options: [`and`, `but`, `so`],
+        answer: 0,
+        hint: `Hai hoạt động xem bản tin và xem thế giới động vật là thông tin bổ sung (có từ "too").`,
+        explain: `Dùng "and" để thêm thông tin tương đồng vào câu.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `My classmate is interested in films, _________ he never watches films on TV.`,
+        options: [`and`, `but`, `so`],
+        answer: 1,
+        hint: `Rất thích phim <> nhưng lại không bao giờ xem phim trên TV (hai ý đối lập).`,
+        explain: `Dùng "but" (nhưng) để nối hai ý trái ngược nhau.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `The characters of the film are very nice, _________ the music doesn't sound very modern.`,
+        options: [`and`, `but`, `so`],
+        answer: 1,
+        hint: `Nhân vật rất hay (khen) <> âm nhạc không hiện đại lắm (chê).`,
+        explain: `Hai vế mang nghĩa đối lập nên dùng "but".`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn liên từ`,
+        prompt: `Mr. Wealthy is very rich, _________ he never feels happy.`,
+        options: [`and`, `but`, `so`],
+        answer: 1,
+        hint: `Rất giàu có <> không bao giờ cảm thấy hạnh phúc.`,
+        explain: `Dùng "but" để diễn tả sự tương phản.`
+      },
+      // Level 2: Mixed MCQ & Error spotting (7-11)
+      {
+        type: `mcq`,
+        level: `Cấp 2 · Nâng cao & Tìm lỗi sai`,
+        prompt: `My brother likes talent shows, _________ he doesn't like animated films.`,
+        options: [`and`, `but`, `or`, `so`],
+        answer: 1,
+        hint: `Một vế là "likes", một vế là "doesn't like".`,
+        explain: `Hai sở thích đối ngược nhau nên chọn "but".`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 2 · Nâng cao & Tìm lỗi sai`,
+        prompt: `I like Doraemon, _________ my sister likes it, too.`,
+        options: [`and`, `but`, `or`, `so`],
+        answer: 0,
+        hint: `Cả hai anh em cùng thích Doraemon (có "too" ở cuối).`,
+        explain: `Dùng "and" để nối hai mệnh đề bổ sung cùng chiều.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 2 · Nâng cao & Tìm lỗi sai`,
+        prompt: `Minh studies very hard, _________ he always gets good grades.`,
+        options: [`and`, `but`, `so`],
+        answer: 2,
+        hint: `Học rất chăm chỉ -> kết quả luôn đạt điểm cao (chú ý dấu phẩy trước chỗ trống).`,
+        explain: `Dùng "so" để chỉ hệ quả tất yếu từ việc học chăm chỉ.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 2 · Nâng cao & Tìm lỗi sai`,
+        prompt: `Tìm phần SAI trong câu: "<u>Although</u> the football game <u>was over</u>, <u>but</u> the fans stayed in their seats <u>cheering</u>."`,
+        options: [`Although`, `was over`, `but`, `cheering`],
+        answer: 2,
+        hint: `Trong tiếng Anh, không bao giờ dùng "Although" và "but" trong cùng một câu!`,
+        explain: `Phải bỏ "but" vì câu đã có "Although" ở đầu câu.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 2 · Nâng cao & Tìm lỗi sai`,
+        prompt: `Tìm từ cần sửa trong câu: "Tom wants <u>to go</u> overseas, <u>and</u> he <u>does not</u> have <u>enough money</u>."`,
+        options: [`to go`, `and (sửa thành but)`, `does not`, `enough money`],
+        answer: 1,
+        hint: `Muốn đi nước ngoài <> không có đủ tiền là hai ý trái ngược.`,
+        explain: `Phải sửa liên từ "and" thành "but".`
+      },
+      // Level 3: Sentence rewriting (12-16)
+      {
+        type: `input`,
+        level: `Cấp 3 · Viết lại câu`,
+        prompt: `Ghép hai câu sau thành một câu hoàn chỉnh bằng liên từ "but":\n"I like Tom. He's annoying."`,
+        accepted: [`i like tom, but he's annoying.`, `i like tom, but he is annoying.`, `i like tom but he's annoying.`, `i like tom but he is annoying.`],
+        wordBank: [`I`, `like`, `Tom,`, `but`, `he's`, `annoying.`],
+        placeholder: `Ví dụ: I like Tom, ...`,
+        hint: `Giữ nguyên vế 1, thêm ", but" rồi viết tiếp vế 2 (nhớ chữ "he's" viết thường).`,
+        explain: `Đáp án chuẩn: "I like Tom, but he's annoying."`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Viết lại câu`,
+        prompt: `Ghép hai câu sau bằng liên từ "so":\n"We're watching a comedy. We're laughing happily."`,
+        accepted: [`we're watching a comedy, so we're laughing happily.`, `we are watching a comedy, so we are laughing happily.`, `we're watching a comedy, so we are laughing happily.`],
+        wordBank: [`We're`, `watching`, `a`, `comedy,`, `so`, `we're`, `laughing`, `happily.`],
+        placeholder: `Nhập câu ghép với "so"…`,
+        hint: `Nhớ đặt dấu phẩy ngay trước "so"!`,
+        explain: `Đáp án chuẩn: "We're watching a comedy, so we're laughing happily."`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Viết lại câu`,
+        prompt: `Ghép hai câu sau bằng liên từ "and":\n"Vy joined The Voice Kids. Her sister joined it, too."`,
+        accepted: [`vy joined the voice kids, and her sister joined it, too.`, `vy joined the voice kids and her sister joined it, too.`, `vy joined the voice kids, and her sister joined it too.`, `vy joined the voice kids and her sister joined it too.`],
+        wordBank: [`Vy`, `joined`, `The`, `Voice`, `Kids,`, `and`, `her`, `sister`, `joined`, `it,`, `too.`],
+        placeholder: `Nhập câu ghép với "and"…`,
+        hint: `Nối hai câu bằng ", and" và giữ nguyên phần còn lại.`,
+        explain: `Đáp án chuẩn: "Vy joined The Voice Kids, and her sister joined it, too."`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Viết lại câu`,
+        prompt: `Viết lại câu dùng liên từ "so" (đưa nguyên nhân lên trước):\n"Mr Minh heated some water. He wanted a cup of tea."`,
+        accepted: [`mr minh wanted a cup of tea, so he heated some water.`, `mr. minh wanted a cup of tea, so he heated some water.`],
+        wordBank: [`Mr`, `Minh`, `wanted`, `a`, `cup`, `of`, `tea,`, `so`, `he`, `heated`, `some`, `water.`],
+        placeholder: `Ông Minh muốn uống trà, nên…`,
+        hint: `Đặt lý do "Mr Minh wanted a cup of tea" lên đầu, rồi ", so he heated some water."`,
+        explain: `Đáp án chuẩn: "Mr Minh wanted a cup of tea, so he heated some water."`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Viết lại câu`,
+        prompt: `Viết lại câu dùng "so" sao cho nghĩa không đổi:\n"Lan does not watch TV on weekdays because she is busy studying."`,
+        accepted: [
+          `lan is busy studying, so she does not watch tv on weekdays.`,
+          `lan is busy studying, so she doesn't watch tv on weekdays.`
+        ],
+        wordBank: [`Lan`, `is`, `busy`, `studying,`, `so`, `she`, `does`, `not`, `watch`, `TV`, `on`, `weekdays.`],
+        placeholder: `Lan is busy studying, ...`,
+        hint: `Bỏ "because", đưa mệnh đề chỉ nguyên nhân "Lan is busy studying" lên đầu + ", so she does not watch TV on weekdays."`,
+        explain: `Đáp án chuẩn: "Lan is busy studying, so she does not watch TV on weekdays."`
+      }
+    ];
+
+    const WH_QUIZ = [
+      // Level 1: MCQ (1-6)
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `— _________ do you like this TV programme?\n— Because it helps me relax.`,
+        options: [`What`, `Where`, `Who`, `Why`],
+        answer: 3,
+        hint: `Câu trả lời bắt đầu bằng "Because…" (vì…).`,
+        explain: `Hỏi nguyên nhân/lí do dùng "Why".`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `— _________ is the weather forecast programme on?\n— At 7.30 p.m. every day.`,
+        options: [`What`, `How`, `When`, `Where`],
+        answer: 2,
+        hint: `Câu trả lời chỉ mốc thời gian ("At 7.30 p.m.").`,
+        explain: `Hỏi về thời gian dùng "When".`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `_________ pen is this? Can I borrow it?`,
+        options: [`Whose`, `Whom`, `Who`, `Which`],
+        answer: 0,
+        hint: `Hỏi cây bút này là CỦA AI (sở hữu).`,
+        explain: `"Whose + danh từ" dùng để hỏi về chủ sở hữu.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `— _________ did you spend in Ha Noi?\n— One week.`,
+        options: [`How many`, `How much`, `How long`, `How often`],
+        answer: 2,
+        hint: `Câu trả lời là một khoảng thời gian ("One week" — 1 tuần).`,
+        explain: `"How long" dùng để hỏi khoảng thời gian kéo dài bao lâu.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `— _________ do you watch TV a day?\n— Twice a day.`,
+        options: [`How often`, `How far`, `How many`, `How much`],
+        answer: 0,
+        hint: `Câu trả lời là tần suất ("Twice a day" — 2 lần mỗi ngày).`,
+        explain: `"How often" dùng để hỏi về mức độ thường xuyên.`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 1 · Chọn từ để hỏi`,
+        prompt: `_________ hours a day do you watch TV?`,
+        options: [`How often`, `How far`, `How many`, `How much`],
+        answer: 2,
+        hint: `"hours" (những giờ) là danh từ đếm được số nhiều!`,
+        explain: `"How many + danh từ đếm được số nhiều" dùng để hỏi số lượng.`
+      },
+      // Level 2: Direct Input Wh-word (7-11)
+      {
+        type: `input`,
+        level: `Cấp 2 · Điền Từ để hỏi`,
+        prompt: `Điền từ để hỏi thích hợp vào chỗ trống:\n"_________ of these channels do you like most?"`,
+        accepted: [`which`],
+        wordBank: [`Which`, `What`, `Who`, `Where`],
+        placeholder: `Gõ 1 từ để hỏi…`,
+        hint: `Có sự lựa chọn giữa các kênh đã xác định ("of these channels").`,
+        explain: `Dùng "Which" khi hỏi về sự lựa chọn trong một nhóm xác định.`
+      },
+      {
+        type: `input`,
+        level: `Cấp 2 · Điền Từ để hỏi`,
+        prompt: `Điền từ để hỏi thích hợp vào chỗ trống:\n"_________ should we place the new TV? — In the kitchen."`,
+        accepted: [`where`],
+        wordBank: [`Where`, `When`, `Why`, `How`],
+        placeholder: `Gõ 1 từ để hỏi…`,
+        hint: `Câu trả lời là nơi chốn ("In the kitchen").`,
+        explain: `Dùng "Where" để hỏi vị trí, địa điểm.`
+      },
+      {
+        type: `input`,
+        level: `Cấp 2 · Điền Từ để hỏi`,
+        prompt: `Điền cụm từ để hỏi thích hợp:\n"_________ does the animal programme last? — About 90 minutes."`,
+        accepted: [`how long`],
+        wordBank: [`How long`, `How often`, `How far`, `How much`],
+        placeholder: `Gõ cụm từ gồm 2 từ…`,
+        hint: `Động từ "last" (kéo dài) + câu trả lời "90 minutes".`,
+        explain: `Dùng "How long" để hỏi khoảng thời gian chương trình kéo dài.`
+      },
+      {
+        type: `input`,
+        level: `Cấp 2 · Điền Từ để hỏi`,
+        prompt: `Điền cụm từ để hỏi thích hợp:\n"_________ does cable TV cost per month?"`,
+        accepted: [`how much`],
+        wordBank: [`How much`, `How many`, `How long`, `How far`],
+        placeholder: `Gõ cụm từ gồm 2 từ…`,
+        hint: `Động từ "cost" hỏi về giá tiền (danh từ không đếm được).`,
+        explain: `Dùng "How much" để hỏi giá tiền.`
+      },
+      {
+        type: `input`,
+        level: `Cấp 2 · Điền Từ để hỏi`,
+        prompt: `Điền từ để hỏi thích hợp:\n"_________ is your favourite MC? — Lai Van Sam."`,
+        accepted: [`who`],
+        wordBank: [`Who`, `Whose`, `What`, `Which`],
+        placeholder: `Gõ 1 từ để hỏi…`,
+        hint: `Câu trả lời là tên người ("Lai Van Sam").`,
+        explain: `Dùng "Who" để hỏi về người.`
+      },
+      // Level 3: Error correction & Making questions (12-16)
+      {
+        type: `mcq`,
+        level: `Cấp 3 · Sửa lỗi & Đặt câu hỏi`,
+        prompt: `Tìm lỗi SAI trong câu: "<u>Where</u> performance <u>in the concert</u> <u>was</u> the <u>most interesting</u>?"`,
+        options: [`Where (sửa thành Which/What)`, `in the concert`, `was`, `most interesting`],
+        answer: 0,
+        hint: `"performance" là tiết mục biểu diễn, không phải nơi chốn!`,
+        explain: `Phải sửa "Where" thành "Which" hoặc "What".`
+      },
+      {
+        type: `mcq`,
+        level: `Cấp 3 · Sửa lỗi & Đặt câu hỏi`,
+        prompt: `Tìm lỗi SAI trong câu: "<u>What</u> do you <u>compare</u> the time you watch TV <u>to</u> the time you spend on <u>other activities</u>?"`,
+        options: [`What (sửa thành How)`, `compare`, `to`, `other activities`],
+        answer: 0,
+        hint: `Hỏi cách thức bạn so sánh như thế nào ("compare ... to ...").`,
+        explain: `Phải sửa "What" thành "How" (Bạn so sánh bằng cách nào).`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Sửa lỗi & Đặt câu hỏi`,
+        prompt: `Đặt câu hỏi cho phần gạch chân:\n"My brother watches TV <u>two</u> hours a day."`,
+        accepted: [
+          `how many hours a day does your brother watch tv?`,
+          `how many hours does your brother watch tv a day?`
+        ],
+        wordBank: [`How`, `many`, `hours`, `a`, `day`, `does`, `your`, `brother`, `watch`, `TV?`],
+        placeholder: `How many hours…`,
+        hint: `Đổi "my brother" -> "your brother", mượn trợ động từ "does", đưa "watches" về nguyên mẫu "watch".`,
+        explain: `Đáp án chuẩn: "How many hours a day does your brother watch TV?"`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Sửa lỗi & Đặt câu hỏi`,
+        prompt: `Đặt câu hỏi cho phần gạch chân:\n"Tom put the remote control <u>on the bookshelf</u>."`,
+        accepted: [
+          `where did tom put the remote control?`
+        ],
+        wordBank: [`Where`, `did`, `Tom`, `put`, `the`, `remote`, `control?`],
+        placeholder: `Where did Tom…`,
+        hint: `Câu gốc ở thì quá khứ đơn ("put" không có -s sau Tom), nên mượn trợ động từ "did" + "Where".`,
+        explain: `Đáp án chuẩn: "Where did Tom put the remote control?"`
+      },
+      {
+        type: `input`,
+        level: `Cấp 3 · Sửa lỗi & Đặt câu hỏi`,
+        prompt: `Đặt câu hỏi cho phần gạch chân:\n"That newsreader usually gets to work <u>by bus</u>."`,
+        accepted: [
+          `how does that newsreader usually get to work?`,
+          `how does that newsreader get to work?`
+        ],
+        wordBank: [`How`, `does`, `that`, `newsreader`, `usually`, `get`, `to`, `work?`],
+        placeholder: `How does that…`,
+        hint: `Hỏi phương tiện đi lại dùng "How", mượn trợ động từ "does" và đưa "gets" về "get".`,
+        explain: `Đáp án chuẩn: "How does that newsreader usually get to work?"`
+      }
+    ];
+
+    /* =========================================================================
+       STATE MANAGEMENT (Persisted via window.notebookAppApi)
+       ========================================================================= */
+    const DEFAULT_STATE = {
+      studentName: ``,
+      soundEnabled: true,
+      snowEnabled: true,
+      activeStage: 1,
+      unlockedStage: 1,
+      vocabTab: `study`,
+      pronTab: `mic`,
+      vocabIndex: 0,
+      vocabPassed: [],
+      pronMicIndex: 0,
+      pronMicPassed: [],
+      pronQuizIndex: 0,
+      pronQuizPassed: [],
+      conjIndex: 0,
+      conjPassed: [],
+      whIndex: 0,
+      whPassed: []
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let vocabFilter = `all`;
+    let vocabSearch = ``;
+
+    // Runtime transient UI state per quiz (whether current question has just been answered correctly)
+    const runtimeSolved = {
+      vocab: false,
+      pronMic: false,
+      pronQuiz: false,
+      conj: false,
+      wh: false
+    };
+
+    async function saveAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (err) {
+        // Ignore transient save errors in preview
+      }
+    }
+
+    async function loadAndBoot() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), saved);
+          }
+        }
+      } catch (err) {
+        // Fallback to default state
+      }
+
+      // Apply loaded state to controls
+      const nameInput = document.getElementById(`student-name-input`);
+      if (nameInput) nameInput.value = appState.studentName || ``;
+
+      updateSoundButtonUI();
+      updateSnowButtonUI();
+      recomputeUnlocks();
+      renderAll();
+      initSnowfall();
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    /* =========================================================================
+       WEB AUDIO SYNTHESIS (Christmas Bells, Success, Gentle Error)
+       ========================================================================= */
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === `suspended`) {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, startOffset, duration, type, volume) {
+      if (!appState.soundEnabled) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + startOffset;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type || `sine`;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(volume || 0.14, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.02);
+    }
+
+    function playCorrectBell() {
+      // Bright Christmas bell arpeggio (C5 - E5 - G5 - C6)
+      playTone(523.25, 0.0, 0.25, `triangle`, 0.15);
+      playTone(659.25, 0.07, 0.28, `triangle`, 0.15);
+      playTone(783.99, 0.14, 0.32, `sine`, 0.16);
+      playTone(1046.5, 0.21, 0.55, `sine`, 0.14);
+    }
+
+    function playWrongSound() {
+      // Soft encouraging low double tap
+      playTone(220, 0.0, 0.16, `triangle`, 0.12);
+      playTone(185, 0.13, 0.24, `triangle`, 0.12);
+    }
+
+    function playChristmasJingle() {
+      // Short "Jingle Bells" phrase: E5 E5 E5 | E5 E5 E5 | E5 G5 C5 D5 E5
+      const notes = [
+        [659.25, 0.00, 0.18], [659.25, 0.20, 0.18], [659.25, 0.40, 0.35],
+        [659.25, 0.80, 0.18], [659.25, 1.00, 0.18], [659.25, 1.20, 0.35],
+        [659.25, 1.60, 0.18], [783.99, 1.80, 0.18], [523.25, 2.00, 0.24],
+        [587.33, 2.26, 0.14], [659.25, 2.42, 0.55]
+      ];
+      notes.forEach(([f, t, d]) => {
+        playTone(f, t, d, `sine`, 0.14);
+        playTone(f * 2, t, d * 0.6, `sine`, 0.04);
+      });
+    }
+
+    function toggleSound() {
+      appState.soundEnabled = !appState.soundEnabled;
+      updateSoundButtonUI();
+      if (appState.soundEnabled) {
+        playCorrectBell();
+      }
+      saveAppState();
+    }
+
+    function updateSoundButtonUI() {
+      const btn = document.getElementById(`sound-toggle-btn`);
+      const label = document.getElementById(`sound-toggle-label`);
+      if (!btn || !label) return;
+      if (appState.soundEnabled) {
+        btn.className = `btn btn-toggle-on`;
+        label.textContent = `Âm thanh: BẬT`;
+      } else {
+        btn.className = `btn btn-ghost`;
+        label.textContent = `Âm thanh: TẮT`;
+      }
+    }
+
+    /* =========================================================================
+       GENTLE CHRISTMAS SNOWFALL
+       ========================================================================= */
+    let snowAnimId = null;
+    let snowflakes = [];
+
+    function initSnowfall() {
+      const canvas = document.getElementById(`snow-canvas`);
+      if (!canvas) return;
+      const prefersReduced = window.matchMedia && window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;
+      if (prefersReduced || !appState.snowEnabled) {
+        const ctx = canvas.getContext(`2d`);
+        if (ctx) ctx.clearRect(0, 0, canvas.width, canvas.height);
+        cancelAnimationFrame(snowAnimId);
+        return;
+      }
+
+      const ctx = canvas.getContext(`2d`);
+      if (!ctx) return;
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      resize();
+      window.addEventListener(`resize`, resize);
+
+      const count = Math.min(60, Math.max(28, Math.floor(window.innerWidth / 22)));
+      snowflakes = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: 1.5 + Math.random() * 2.8,
+        vy: 0.4 + Math.random() * 0.9,
+        vx: -0.3 + Math.random() * 0.6,
+        alpha: 0.25 + Math.random() * 0.55
+      }));
+
+      function step() {
+        if (!appState.snowEnabled) {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          return;
+        }
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = 0; i < snowflakes.length; i++) {
+          const f = snowflakes[i];
+          f.y += f.vy;
+          f.x += f.vx + Math.sin(f.y * 0.015) * 0.25;
+          if (f.y > canvas.height + 6) {
+            f.y = -6;
+            f.x = Math.random() * canvas.width;
+          }
+          if (f.x > canvas.width + 6) f.x = -6;
+          if (f.x < -6) f.x = canvas.width + 6;
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(247, 244, 238, ${f.alpha})`;
+          ctx.fill();
+        }
+        snowAnimId = requestAnimationFrame(step);
+      }
+      cancelAnimationFrame(snowAnimId);
+      step();
+    }
+
+    function toggleSnow() {
+      appState.snowEnabled = !appState.snowEnabled;
+      updateSnowButtonUI();
+      initSnowfall();
+      saveAppState();
+    }
+
+    function updateSnowButtonUI() {
+      const label = document.getElementById(`snow-toggle-label`);
+      if (label) {
+        label.textContent = appState.snowEnabled ? `Tuyết rơi: BẬT` : `Tuyết rơi: TẮT`;
+      }
+    }
+
+    /* =========================================================================
+       ENGLISH SPEECH SYNTHESIS HELPER
+       ========================================================================= */
+    function speakWord(text) {
+      try {
+        if (`speechSynthesis` in window) {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = `en-GB`;
+          utter.rate = 0.85;
+          window.speechSynthesis.speak(utter);
+        } else {
+          playTone(660, 0, 0.12, `sine`, 0.08);
+        }
+      } catch (e) {
+        // Silent fallback
+      }
+    }
+
+    /* =========================================================================
+       PROGRESS, LOCKING & STAGE NAVIGATION
+       ========================================================================= */
+    function recomputeUnlocks() {
+      let unlocked = 1;
+      if (appState.vocabPassed.length >= VOCAB_QUIZ.length) {
+        unlocked = 2;
+      }
+      if (unlocked >= 2 && appState.pronMicPassed.length >= PRON_MIC_WORDS.length && appState.pronQuizPassed.length >= PRON_QUIZ.length) {
+        unlocked = 3;
+      }
+      if (unlocked >= 3 && appState.conjPassed.length >= CONJ_QUIZ.length) {
+        unlocked = 4;
+      }
+      if (unlocked >= 4 && appState.whPassed.length >= WH_QUIZ.length) {
+        unlocked = 5;
+      }
+      appState.unlockedStage = unlocked;
+      if (appState.activeStage > appState.unlockedStage) {
+        appState.activeStage = appState.unlockedStage;
+      }
+    }
+
+    function updateHeaderProgress() {
+      const totalItems = VOCAB_QUIZ.length + PRON_MIC_WORDS.length + PRON_QUIZ.length + CONJ_QUIZ.length + WH_QUIZ.length; // 10+8+8+16+16 = 58
+      const doneItems = appState.vocabPassed.length + appState.pronMicPassed.length + appState.pronQuizPassed.length + appState.conjPassed.length + appState.whPassed.length;
+      const pct = Math.round((doneItems / totalItems) * 100);
+
+      const starsEl = document.getElementById(`total-stars-display`);
+      if (starsEl) starsEl.textContent = `${doneItems} / ${totalItems} ★`;
+
+      const barEl = document.getElementById(`overall-progress-bar`);
+      if (barEl) barEl.style.width = `${pct}%`;
+
+      const badgeEl = document.getElementById(`unlocked-badge`);
+      if (badgeEl) badgeEl.textContent = `Chặng ${appState.unlockedStage} / 5`;
+
+      const hintEl = document.getElementById(`progress-hint-text`);
+      if (hintEl) {
+        const hints = {
+          1: `Hoàn thành 10 câu Từ vựng để rung chuông mở khóa Thử thách Phát âm!`,
+          2: `Hoàn thành 8 từ Micro + 8 câu Âm & Trọng âm để mở khóa Chặng 3 (Liên từ)!`,
+          3: `Chinh phục đủ 16 câu Liên từ (and, but, so) để mở khóa Chặng 4 (Wh-questions)!`,
+          4: `Hoàn thành 16 câu Từ để hỏi để nhận Thiệp Giáng sinh từ Cô Ms Thảo!`,
+          5: `Tuyệt vời! Em đã hoàn thành 100% bài tập Unit 7 của cô Ms Thảo!`
+        };
+        hintEl.textContent = hints[appState.unlockedStage] || ``;
+      }
+
+      // Stage nav pills
+      for (let s = 1; s <= 5; s++) {
+        const pill = document.getElementById(`nav-stage-${s}`);
+        const status = document.getElementById(`nav-status-${s}`);
+        if (!pill || !status) continue;
+        pill.classList.remove(`is-active`, `is-done`, `is-locked`);
+        if (s === appState.activeStage) pill.classList.add(`is-active`);
+        if (s < appState.unlockedStage || (s === 5 && appState.unlockedStage === 5)) {
+          pill.classList.add(`is-done`);
+          status.textContent = `✓ Đã xong`;
+        } else if (s <= appState.unlockedStage) {
+          status.textContent = `Đang mở`;
+        } else {
+          pill.classList.add(`is-locked`);
+          status.textContent = `🔒 Khóa`;
+        }
+      }
+    }
+
+    function selectStage(stageNum) {
+      if (stageNum > appState.unlockedStage) {
+        playWrongSound();
+        const hintEl = document.getElementById(`progress-hint-text`);
+        if (hintEl) {
+          hintEl.textContent = `Chặng ${stageNum} đang khóa! Em hãy hoàn thành đúng các câu ở Chặng ${appState.unlockedStage} trước nhé.`;
+        }
+        return;
+      }
+      appState.activeStage = stageNum;
+      saveAppState();
+      renderStageVisibility();
+      updateHeaderProgress();
+    }
+
+    function renderStageVisibility() {
+      for (let s = 1; s <= 5; s++) {
+        const sec = document.getElementById(`stage-${s}`);
+        if (!sec) continue;
+        if (s === appState.activeStage) {
+          sec.classList.remove(`is-hidden`);
+        } else {
+          sec.classList.add(`is-hidden`);
+        }
+      }
+      const certName = document.getElementById(`cert-student-name`);
+      if (certName) {
+        certName.textContent = appState.studentName.trim() || `Bạn Nhỏ Lớp 6`;
+      }
+    }
+
+    function handleNameChange(val) {
+      appState.studentName = val;
+      const certName = document.getElementById(`cert-student-name`);
+      if (certName) certName.textContent = val.trim() || `Bạn Nhỏ Lớp 6`;
+      saveAppState();
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        const span = btn.querySelector(`span`);
+        if (span) span.textContent = `Bấm lần nữa để xóa tiến độ`;
+        setTimeout(() => {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            if (span) span.textContent = `Làm lại từ đầu`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      const span = btn.querySelector(`span`);
+      if (span) span.textContent = `Làm lại từ đầu`;
+
+      const keepName = appState.studentName;
+      const keepSound = appState.soundEnabled;
+      const keepSnow = appState.snowEnabled;
+      appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      appState.studentName = keepName;
+      appState.soundEnabled = keepSound;
+      appState.snowEnabled = keepSnow;
+      Object.keys(runtimeSolved).forEach((k) => { runtimeSolved[k] = false; });
+      saveAppState();
+      renderAll();
+    }
+
+    function toggleTheory(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle(`is-hidden`);
+    }
+
+    /* =========================================================================
+       STAGE 1: VOCABULARY STUDY & QUIZ
+       ========================================================================= */
+    function switchVocabTab(tab) {
+      appState.vocabTab = tab;
+      const studyBtn = document.getElementById(`vocab-tab-study`);
+      const quizBtn = document.getElementById(`vocab-tab-quiz`);
+      const studyPanel = document.getElementById(`vocab-study-panel`);
+      const quizPanel = document.getElementById(`vocab-quiz-panel`);
+      if (studyBtn) studyBtn.classList.toggle(`is-active`, tab === `study`);
+      if (quizBtn) quizBtn.classList.toggle(`is-active`, tab === `quiz`);
+      if (studyPanel) studyPanel.classList.toggle(`is-hidden`, tab !== `study`);
+      if (quizPanel) quizPanel.classList.toggle(`is-hidden`, tab !== `quiz`);
+      saveAppState();
+    }
+
+    function filterVocab(pos, btn) {
+      vocabFilter = pos;
+      document.querySelectorAll(`.filter-chips .chip`).forEach((c) => c.classList.remove(`is-active`));
+      if (btn) btn.classList.add(`is-active`);
+      renderVocabGrid();
+    }
+
+    function searchVocab(q) {
+      vocabSearch = (q || ``).toLowerCase().trim();
+      renderVocabGrid();
+    }
+
+    function renderVocabGrid() {
+      const grid = document.getElementById(`vocab-grid`);
+      if (!grid) return;
+      const items = VOCAB_LIST.filter((item) => {
+        const matchPos = vocabFilter === `all` || item.pos === vocabFilter;
+        const matchQuery = !vocabSearch ||
+          item.word.toLowerCase().includes(vocabSearch) ||
+          item.meaning.toLowerCase().includes(vocabSearch);
+        return matchPos && matchQuery;
+      });
+      if (items.length === 0) {
+        grid.innerHTML = `<div class="grammar-card" style="grid-column: 1 / -1;"><p>Không tìm thấy từ nào khớp với "${escapeHtml(vocabSearch)}". Em thử xóa ô tìm kiếm hoặc chọn "Tất cả (38)" nhé.</p></div>`;
+        return;
+      }
+      grid.innerHTML = items.map((item) => `
+        <article class="vocab-card">
+          <div class="vocab-top">
+            <div>
+              <h3 class="vocab-word">${escapeHtml(item.word)}</h3>
+              <span class="vocab-ipa">${escapeHtml(item.ipa)}</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.35rem;">
+              <span class="vocab-pos">(${escapeHtml(item.pos)})</span>
+              <button type="button" class="speak-mini" aria-label="Nghe phát âm từ ${escapeHtml(item.word)}" onclick="speakWord('${escapeAttr(item.word)}')">
+                <i data-lucide="volume-2" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          <p class="vocab-meaning">${escapeHtml(item.meaning)}</p>
+          <p style="margin: 0; font-size: 0.82rem; color: var(--on-surface-variant); opacity: 0.85;">${escapeHtml(item.example)}</p>
+        </article>
+      `).join(``);
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    /* =========================================================================
+       GENERIC LOCKED-PROGRESSION QUIZ ENGINE (Used by Stages 1, 2B, 3, 4)
+       ========================================================================= */
+    function renderQuiz(config) {
+      const container = document.getElementById(config.containerId);
+      if (!container) return;
+
+      const idx = appState[config.indexKey];
+      const passedArr = appState[config.passedKey];
+      const list = config.questions;
+      const q = list[idx];
+      const alreadyPassed = passedArr.includes(idx) || runtimeSolved[config.key];
+      const allCompleted = passedArr.length >= list.length;
+
+      const dotsHtml = list.map((_, i) => {
+        const cls = i === idx ? `is-current` : (passedArr.includes(i) ? `is-passed` : ``);
+        return `<span class="q-dot ${cls}" title="Câu ${i + 1}">${passedArr.includes(i) ? `✓` : i + 1}</span>`;
+      }).join(``);
+
+      let interactiveHtml = ``;
+      if (q.type === `mcq`) {
+        const letters = [`A`, `B`, `C`, `D`];
+        interactiveHtml = `
+          <div class="options-grid">
+            ${q.options.map((opt, oIdx) => {
+              const isAns = alreadyPassed && oIdx === q.answer;
+              return `
+                <button type="button"
+                        class="option-btn ${isAns ? `is-correct` : ``}"
+                        id="${config.key}-opt-${oIdx}"
+                        ${alreadyPassed ? `disabled` : ``}
+                        onclick="submitMcq('${config.key}', ${oIdx})">
+                  <span class="option-letter">${letters[oIdx]}</span>
+                  <span>${opt}</span>
+                </button>
+              `;
+            }).join(``)}
+          </div>
+        `;
+      } else if (q.type === `input`) {
+        const bankHtml = (q.wordBank || []).map((w) => `
+          <button type="button" class="word-token" ${alreadyPassed ? `disabled` : ``} onclick="appendWordToken('${config.key}', '${escapeAttr(w)}')">${escapeHtml(w)}</button>
+        `).join(``);
+        interactiveHtml = `
+          <div style="display: grid; gap: var(--space-sm);">
+            <div class="word-bank" aria-label="Gợi ý bấm nhanh từ">
+              <span class="field-label" style="width: 100%; padding-left: 0;">Gợi ý bấm nhanh từ (hoặc tự gõ bên dưới):</span>
+              ${bankHtml}
+            </div>
+            <div class="answer-row">
+              <div class="answer-input-wrap">
+                <label class="field-label" for="${config.key}-text-input">Câu trả lời của em</label>
+                <input type="text"
+                       id="${config.key}-text-input"
+                       class="pill-input"
+                       placeholder="${escapeHtml(q.placeholder || `Nhập đáp án…`)}"
+                       value="${alreadyPassed ? escapeHtml(q.accepted[0]) : ``}"
+                       ${alreadyPassed ? `disabled` : ``}
+                       onkeydown="if(event.key==='Enter'){submitInput('${config.key}');}">
+              </div>
+              <button type="button" class="btn btn-primary" ${alreadyPassed ? `disabled` : ``} onclick="submitInput('${config.key}')">
+                <i data-lucide="check" aria-hidden="true"></i>
+                <span>Kiểm tra đáp án</span>
+              </button>
+              <button type="button" class="btn btn-ghost" ${alreadyPassed ? `disabled` : ``} onclick="clearInput('${config.key}')">
+                <span>Xóa</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const isLast = idx === list.length - 1;
+      const nextBtnText = isLast
+        ? (allCompleted ? config.finishLabel : `Hoàn thành phần này!`)
+        : `Câu tiếp theo →`;
+
+      container.innerHTML = `
+        <div class="quiz-meta">
+          <div style="display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap;">
+            <span class="badge badge-gold">Câu ${idx + 1} / ${list.length}</span>
+            ${q.level ? `<span class="badge badge-frost">${escapeHtml(q.level)}</span>` : ``}
+          </div>
+          <div class="question-dots">${dotsHtml}</div>
+        </div>
+
+        <div class="question-box">
+          <p class="question-prompt">${formatPromptHtml(q.prompt)}</p>
+          ${interactiveHtml}
+        </div>
+
+        <div class="feedback-box ${alreadyPassed ? `is-visible is-success` : ``}" id="${config.key}-feedback">
+          <i data-lucide="${alreadyPassed ? `sparkles` : `info`}" aria-hidden="true"></i>
+          <div>
+            <strong>${alreadyPassed ? `Chính xác! Chuông Giáng sinh đã reo!` : ``}</strong>
+            <div>${alreadyPassed ? escapeHtml(q.explain) : ``}</div>
+          </div>
+        </div>
+
+        <div class="quiz-footer">
+          <button type="button" class="btn btn-ghost" ${idx === 0 ? `disabled` : ``} onclick="prevQuestion('${config.key}')">
+            ← Câu trước
+          </button>
+          <div style="display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap;">
+            ${!alreadyPassed ? `<span class="badge badge-berry">🔒 Trả lời đúng để mở khóa câu tiếp theo</span>` : ``}
+            <button type="button" class="btn btn-secondary" id="${config.key}-next-btn" ${alreadyPassed ? `` : `disabled`} onclick="nextQuestion('${config.key}')">
+              <span>${nextBtnText}</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function getQuizConfig(key) {
+      if (key === `vocab`) return { key: `vocab`, containerId: `vocab-quiz-arena`, indexKey: `vocabIndex`, passedKey: `vocabPassed`, questions: VOCAB_QUIZ, finishLabel: `Mở khóa Chặng 2: Phát âm →`, onFinish: () => { selectStage(2); } };
+      if (key === `pronQuiz`) return { key: `pronQuiz`, containerId: `pron-quiz-arena`, indexKey: `pronQuizIndex`, passedKey: `pronQuizPassed`, questions: PRON_QUIZ, finishLabel: `Mở khóa Chặng 3: Liên từ →`, onFinish: () => { selectStage(3); } };
+      if (key === `conj`) return { key: `conj`, containerId: `conj-quiz-arena`, indexKey: `conjIndex`, passedKey: `conjPassed`, questions: CONJ_QUIZ, finishLabel: `Mở khóa Chặng 4: Từ để hỏi →`, onFinish: () => { selectStage(4); } };
+      if (key === `wh`) return { key: `wh`, containerId: `wh-quiz-arena`, indexKey: `whIndex`, passedKey: `whPassed`, questions: WH_QUIZ, finishLabel: `Nhận Thiệp Giáng Sinh →`, onFinish: () => { selectStage(5); playChristmasJingle(); } };
+      return null;
+    }
+
+    function submitMcq(key, chosenIdx) {
+      const cfg = getQuizConfig(key);
+      if (!cfg) return;
+      const idx = appState[cfg.indexKey];
+      const q = cfg.questions[idx];
+      const fb = document.getElementById(`${key}-feedback`);
+      const nextBtn = document.getElementById(`${key}-next-btn`);
+
+      if (chosenIdx === q.answer) {
+        playCorrectBell();
+        runtimeSolved[key] = true;
+        if (!appState[cfg.passedKey].includes(idx)) {
+          appState[cfg.passedKey].push(idx);
+        }
+        const optBtn = document.getElementById(`${key}-opt-${chosenIdx}`);
+        if (optBtn) optBtn.classList.add(`is-correct`);
+        // Disable other options
+        q.options.forEach((_, i) => {
+          const b = document.getElementById(`${key}-opt-${i}`);
+          if (b) b.disabled = true;
+        });
+        if (fb) {
+          fb.className = `feedback-box is-visible is-success`;
+          fb.innerHTML = `<i data-lucide="sparkles" aria-hidden="true"></i><div><strong>Tuyệt vời! Chính xác!</strong><div>${escapeHtml(q.explain)}</div></div>`;
+        }
+        if (nextBtn) nextBtn.disabled = false;
+
+        recomputeUnlocks();
+        updateHeaderProgress();
+        saveAppState();
+        if (window.lucide) window.lucide.createIcons();
+      } else {
+        playWrongSound();
+        const optBtn = document.getElementById(`${key}-opt-${chosenIdx}`);
+        if (optBtn) {
+          optBtn.classList.add(`is-wrong`);
+          setTimeout(() => optBtn.classList.remove(`is-wrong`), 900);
+        }
+        if (fb) {
+          fb.className = `feedback-box is-visible is-error`;
+          fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Chưa đúng rồi, thử lại nhé!</strong><div>Gợi ý của cô Ms Thảo: ${escapeHtml(q.hint)}</div></div>`;
+        }
+        if (window.lucide) window.lucide.createIcons();
+      }
+    }
+
+    function appendWordToken(key, word) {
+      const inp = document.getElementById(`${key}-text-input`);
+      if (!inp) return;
+      const cur = inp.value.trim();
+      inp.value = cur ? `${cur} ${word}` : word;
+      inp.focus();
+    }
+
+    function clearInput(key) {
+      const inp = document.getElementById(`${key}-text-input`);
+      if (inp) {
+        inp.value = ``;
+        inp.focus();
+      }
+    }
+
+    function normalizeAnswer(str) {
+      return (str || ``)
+        .toLowerCase()
+        .replace(/[“”"']/g, `'`)
+        .replace(/\s+/g, ` `)
+        .replace(/\s+([.,?!])/g, `$1`)
+        .trim();
+    }
+
+    function submitInput(key) {
+      const cfg = getQuizConfig(key);
+      if (!cfg) return;
+      const idx = appState[cfg.indexKey];
+      const q = cfg.questions[idx];
+      const inp = document.getElementById(`${key}-text-input`);
+      const fb = document.getElementById(`${key}-feedback`);
+      const nextBtn = document.getElementById(`${key}-next-btn`);
+      if (!inp) return;
+
+      const userVal = normalizeAnswer(inp.value);
+      if (!userVal) {
+        playWrongSound();
+        if (fb) {
+          fb.className = `feedback-box is-visible is-error`;
+          fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Em chưa nhập đáp án!</strong><div>Hãy bấm chọn các từ gợi ý hoặc gõ câu trả lời vào ô nhé.</div></div>`;
+        }
+        if (window.lucide) window.lucide.createIcons();
+        return;
+      }
+
+      const isMatch = q.accepted.some((acc) => {
+        const normAcc = normalizeAnswer(acc);
+        // Allow optional trailing period/question mark match if core sentence matches
+        return userVal === normAcc || userVal.replace(/[.?]$/, ``) === normAcc.replace(/[.?]$/, ``);
+      });
+
+      if (isMatch) {
+        playCorrectBell();
+        runtimeSolved[key] = true;
+        if (!appState[cfg.passedKey].includes(idx)) {
+          appState[cfg.passedKey].push(idx);
+        }
+        inp.disabled = true;
+        if (fb) {
+          fb.className = `feedback-box is-visible is-success`;
+          fb.innerHTML = `<i data-lucide="sparkles" aria-hidden="true"></i><div><strong>Chính xác tuyệt đối!</strong><div>${escapeHtml(q.explain)}</div></div>`;
+        }
+        if (nextBtn) nextBtn.disabled = false;
+
+        recomputeUnlocks();
+        updateHeaderProgress();
+        saveAppState();
+        if (window.lucide) window.lucide.createIcons();
+      } else {
+        playWrongSound();
+        if (fb) {
+          fb.className = `feedback-box is-visible is-error`;
+          fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Chưa khớp rồi! Em kiểm tra lại chính tả và dấu phẩy nhé.</strong><div>Gợi ý: ${escapeHtml(q.hint)}</div></div>`;
+        }
+        if (window.lucide) window.lucide.createIcons();
+      }
+    }
+
+    function prevQuestion(key) {
+      const cfg = getQuizConfig(key);
+      if (!cfg) return;
+      if (appState[cfg.indexKey] > 0) {
+        appState[cfg.indexKey] -= 1;
+        runtimeSolved[key] = false;
+        saveAppState();
+        renderQuiz(cfg);
+      }
+    }
+
+    function nextQuestion(key) {
+      const cfg = getQuizConfig(key);
+      if (!cfg) return;
+      const idx = appState[cfg.indexKey];
+      if (!appState[cfg.passedKey].includes(idx)) return; // Hard gate!
+
+      if (idx < cfg.questions.length - 1) {
+        appState[cfg.indexKey] += 1;
+        runtimeSolved[key] = false;
+        saveAppState();
+        renderQuiz(cfg);
+      } else {
+        recomputeUnlocks();
+        updateHeaderProgress();
+        saveAppState();
+        playChristmasJingle();
+        if (typeof cfg.onFinish === `function`) {
+          cfg.onFinish();
+        }
+      }
+    }
+
+    /* =========================================================================
+       STAGE 2: MICROPHONE VOICE PRONUNCIATION CHALLENGE
+       ========================================================================= */
+    let micStream = null;
+    let micAnalyser = null;
+    let micVisId = null;
+    let isListening = false;
+    let lastRecordedAudioUrl = null;
+
+    function switchPronTab(tab) {
+      appState.pronTab = tab;
+      const micBtn = document.getElementById(`pron-tab-mic`);
+      const quizBtn = document.getElementById(`pron-tab-quiz`);
+      const micPanel = document.getElementById(`pron-mic-panel`);
+      const quizPanel = document.getElementById(`pron-quiz-panel`);
+      if (micBtn) micBtn.classList.toggle(`is-active`, tab === `mic`);
+      if (quizBtn) quizBtn.classList.toggle(`is-active`, tab === `quiz`);
+      if (micPanel) micPanel.classList.toggle(`is-hidden`, tab !== `mic`);
+      if (quizPanel) quizPanel.classList.toggle(`is-hidden`, tab !== `quiz`);
+      saveAppState();
+    }
+
+    function renderMicStudio() {
+      const container = document.getElementById(`mic-studio-container`);
+      if (!container) return;
+
+      const idx = appState.pronMicIndex;
+      const item = PRON_MIC_WORDS[idx];
+      const passed = appState.pronMicPassed.includes(idx) || runtimeSolved.pronMic;
+
+      const dotsHtml = PRON_MIC_WORDS.map((_, i) => {
+        const cls = i === idx ? `is-current` : (appState.pronMicPassed.includes(i) ? `is-passed` : ``);
+        return `<span class="q-dot ${cls}">${appState.pronMicPassed.includes(i) ? `✓` : i + 1}</span>`;
+      }).join(``);
+
+      const isLast = idx === PRON_MIC_WORDS.length - 1;
+
+      container.innerHTML = `
+        <div class="quiz-meta">
+          <div style="display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap;">
+            <span class="badge badge-berry">Từ ${idx + 1} / ${PRON_MIC_WORDS.length}</span>
+            <span class="badge badge-gold">${escapeHtml(item.soundLabel)}</span>
+          </div>
+          <div class="question-dots">${dotsHtml}</div>
+        </div>
+
+        <div class="target-word-banner">
+          <div>
+            <h3 class="target-word-big">${escapeHtml(item.word)}</h3>
+            <div style="display: flex; gap: var(--space-md); align-items: center; flex-wrap: wrap; margin-top: 0.25rem;">
+              <span class="vocab-ipa" style="font-size: 1rem;">${escapeHtml(item.ipa)}</span>
+              <span style="color: var(--on-surface-variant); font-weight: 600;">Nghĩa: ${escapeHtml(item.meaning)}</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-gold" onclick="speakWord('${escapeAttr(item.word)}')">
+            <i data-lucide="volume-2" aria-hidden="true"></i>
+            <span>Nghe phát âm mẫu</span>
+          </button>
+        </div>
+
+        <p style="margin: 0; color: var(--on-surface-variant);">
+          <strong>Mẹo của cô Ms Thảo:</strong> ${escapeHtml(item.tip)}
+        </p>
+
+        <canvas id="mic-visualizer" aria-label="Sóng âm thanh micro"></canvas>
+
+        <div class="mic-actions">
+          <button type="button" id="mic-record-btn" class="btn btn-primary" ${passed ? `disabled` : ``} onclick="startPronunciationCheck()">
+            <i data-lucide="mic" aria-hidden="true"></i>
+            <span id="mic-btn-label">${isListening ? `Đang lắng nghe…` : `Nhấn để Đọc qua Micro`}</span>
+          </button>
+
+          <button type="button" id="mic-playback-btn" class="btn btn-ghost is-hidden" onclick="playBackRecording()">
+            <i data-lucide="play" aria-hidden="true"></i>
+            <span>Nghe lại giọng em</span>
+          </button>
+        </div>
+
+        <div class="feedback-box ${passed ? `is-visible is-success` : ``}" id="mic-feedback">
+          <i data-lucide="${passed ? `sparkles` : `info`}" aria-hidden="true"></i>
+          <div>
+            <strong>${passed ? `Xuất sắc! Em đã phát âm đạt từ "${escapeHtml(item.word)}"!` : ``}</strong>
+            <div>${passed ? `Hãy bấm "Từ tiếp theo" để luyện từ mới nhé.` : ``}</div>
+          </div>
+        </div>
+
+        <!-- Fallback Phonetic Check if browser blocks mic/speech -->
+        <div id="mic-fallback-box" class="question-box is-hidden">
+          <p class="question-prompt" style="font-size: 1rem;">
+            Kiểm tra dự phòng (khi thiết bị chặn Micro): Hãy bấm "Nghe phát âm mẫu", đọc to từ <strong>${escapeHtml(item.word)}</strong> 2 lần, rồi chọn âm đúng của chữ "th" trong từ này:
+          </p>
+          <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+            <button type="button" class="btn btn-ghost" onclick="verifyMicFallback('/θ/')">Âm vô thanh /θ/</button>
+            <button type="button" class="btn btn-ghost" onclick="verifyMicFallback('/ð/')">Âm hữu thanh /ð/</button>
+          </div>
+        </div>
+
+        <div class="quiz-footer">
+          <button type="button" class="btn btn-ghost" ${idx === 0 ? `disabled` : ``} onclick="prevMicWord()">
+            ← Từ trước
+          </button>
+          <div style="display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap;">
+            ${!passed ? `<span class="badge badge-berry">🔒 Đọc đạt từ này để mở khóa từ tiếp theo</span>` : ``}
+            <button type="button" class="btn btn-secondary" id="mic-next-btn" ${passed ? `` : `disabled`} onclick="nextMicWord()">
+              <span>${isLast ? `Sang phần Trắc nghiệm Âm →` : `Từ tiếp theo →`}</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      drawIdleVisualizer();
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function drawIdleVisualizer() {
+      const canvas = document.getElementById(`mic-visualizer`);
+      if (!canvas) return;
+      canvas.width = canvas.offsetWidth || 600;
+      canvas.height = canvas.offsetHeight || 72;
+      const ctx = canvas.getContext(`2d`);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const midY = canvas.height / 2;
+      ctx.strokeStyle = `rgba(92, 196, 245, 0.35)`;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(16, midY);
+      ctx.lineTo(canvas.width - 16, midY);
+      ctx.stroke();
+    }
+
+    function levenshtein(a, b) {
+      const m = a.length;
+      const n = b.length;
+      const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+      for (let i = 0; i <= m; i++) dp[i][0] = i;
+      for (let j = 0; j <= n; j++) dp[0][j] = j;
+      for (let i = 1; i <= m; i++) {
+        for (let j = 1; j <= n; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+        }
+      }
+      return dp[m][n];
+    }
+
+    function matchSpokenTranscript(transcriptList, item) {
+      const targets = [item.word].concat(item.accept || []);
+      for (let tIdx = 0; tIdx < transcriptList.length; tIdx++) {
+        const spoken = (transcriptList[tIdx] || ``).toLowerCase().replace(/[^a-z0-9\s]/g, ` `).trim();
+        const tokens = spoken.split(/\s+/);
+        for (let k = 0; k < targets.length; k++) {
+          const target = targets[k].toLowerCase();
+          if (spoken === target || tokens.includes(target)) return { ok: true, heard: spoken };
+          for (let w = 0; w < tokens.length; w++) {
+            const tok = tokens[w];
+            if (!tok) continue;
+            const maxLen = Math.max(tok.length, target.length);
+            const dist = levenshtein(tok, target);
+            if ((maxLen - dist) / maxLen >= 0.72) {
+              return { ok: true, heard: spoken };
+            }
+          }
+        }
+      }
+      return { ok: false, heard: transcriptList[0] || `` };
+    }
+
+    function stopMicVisuals() {
+      isListening = false;
+      cancelAnimationFrame(micVisId);
+      if (micStream) {
+        micStream.getTracks().forEach((tr) => tr.stop());
+        micStream = null;
+      }
+      const btn = document.getElementById(`mic-record-btn`);
+      const lbl = document.getElementById(`mic-btn-label`);
+      if (btn) btn.disabled = runtimeSolved.pronMic || appState.pronMicPassed.includes(appState.pronMicIndex);
+      if (lbl) lbl.textContent = `Nhấn để Đọc qua Micro`;
+    }
+
+    async function startPronunciationCheck() {
+      if (isListening) return;
+      const idx = appState.pronMicIndex;
+      const item = PRON_MIC_WORDS[idx];
+      const fb = document.getElementById(`mic-feedback`);
+      const lbl = document.getElementById(`mic-btn-label`);
+      const fallbackBox = document.getElementById(`mic-fallback-box`);
+
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+      // Try to open microphone stream for live waveform & playback
+      let gotStream = false;
+      let peakEnergy = 0;
+      let recorder = null;
+      let chunks = [];
+
+      if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        try {
+          micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          gotStream = true;
+
+          // Setup live visualizer
+          const ctx = getAudioCtx();
+          if (ctx) {
+            const src = ctx.createMediaStreamSource(micStream);
+            micAnalyser = ctx.createAnalyser();
+            micAnalyser.fftSize = 64;
+            src.connect(micAnalyser);
+
+            const canvas = document.getElementById(`mic-visualizer`);
+            if (canvas) {
+              canvas.width = canvas.offsetWidth || 600;
+              canvas.height = canvas.offsetHeight || 72;
+              const c2d = canvas.getContext(`2d`);
+              const dataArr = new Uint8Array(micAnalyser.frequencyBinCount);
+              function drawBars() {
+                if (!isListening || !c2d) return;
+                micAnalyser.getByteFrequencyData(dataArr);
+                let sum = 0;
+                c2d.clearRect(0, 0, canvas.width, canvas.height);
+                const barW = Math.max(4, Math.floor((canvas.width - 32) / dataArr.length) - 3);
+                for (let i = 0; i < dataArr.length; i++) {
+                  const v = dataArr[i];
+                  sum += v;
+                  const h = Math.max(4, (v / 255) * (canvas.height - 16));
+                  const x = 16 + i * (barW + 3);
+                  const y = (canvas.height - h) / 2;
+                  c2d.fillStyle = i % 2 === 0 ? `#5be0a0` : `#f5b841`;
+                  c2d.fillRect(x, y, barW, h);
+                }
+                const avg = sum / dataArr.length;
+                if (avg > peakEnergy) peakEnergy = avg;
+                micVisId = requestAnimationFrame(drawBars);
+              }
+              isListening = true;
+              drawBars();
+            }
+          }
+
+          // Optional MediaRecorder for playback
+          if (window.MediaRecorder) {
+            try {
+              recorder = new MediaRecorder(micStream);
+              recorder.ondataavailable = (ev) => { if (ev.data && ev.data.size > 0) chunks.push(ev.data); };
+              recorder.onstop = () => {
+                if (chunks.length > 0) {
+                  const blob = new Blob(chunks, { type: recorder.mimeType || `audio/webm` });
+                  if (lastRecordedAudioUrl) URL.revokeObjectURL(lastRecordedAudioUrl);
+                  lastRecordedAudioUrl = URL.createObjectURL(blob);
+                  const pbBtn = document.getElementById(`mic-playback-btn`);
+                  if (pbBtn) pbBtn.classList.remove(`is-hidden`);
+                }
+              };
+              recorder.start();
+            } catch (recErr) {
+              // Recorder unsupported
+            }
+          }
+        } catch (micErr) {
+          gotStream = false;
+        }
+      }
+
+      isListening = true;
+      if (lbl) lbl.textContent = `Đang nghe em đọc "${item.word}"…`;
+      if (fb) {
+        fb.className = `feedback-box is-visible is-success`;
+        fb.innerHTML = `<i data-lucide="mic" aria-hidden="true"></i><div><strong>Micro đang bật!</strong><div>Hãy đọc to, rõ từ <strong>${escapeHtml(item.word)}</strong> ngay bây giờ…</div></div>`;
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      if (SpeechRec) {
+        try {
+          const rec = new SpeechRec();
+          rec.lang = `en-US`;
+          rec.interimResults = false;
+          rec.maxAlternatives = 5;
+
+          let handled = false;
+          rec.onresult = (event) => {
+            handled = true;
+            if (recorder && recorder.state === `recording`) recorder.stop();
+            stopMicVisuals();
+
+            const alts = [];
+            if (event.results && event.results[0]) {
+              for (let i = 0; i < event.results[0].length; i++) {
+                alts.push(event.results[0][i].transcript);
+              }
+            }
+            const res = matchSpokenTranscript(alts, item);
+            if (res.ok) {
+              markMicWordPassed(idx, `Nghe nhận được: "${res.heard}" — Phát âm chuẩn!`);
+            } else {
+              playWrongSound();
+              if (fb) {
+                fb.className = `feedback-box is-visible is-error`;
+                fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Máy nghe thành "${escapeHtml(res.heard || `(chưa rõ)`)}"!</strong><div>Em bấm "Nghe phát âm mẫu" rồi nhấn Micro đọc lại từ <strong>${escapeHtml(item.word)}</strong> nhé.</div></div>`;
+                if (window.lucide) window.lucide.createIcons();
+              }
+            }
+          };
+
+          rec.onerror = () => {
+            if (handled) return;
+            handled = true;
+            if (recorder && recorder.state === `recording`) recorder.stop();
+            stopMicVisuals();
+
+            if (gotStream && peakEnergy > 14) {
+              markMicWordPassed(idx, `Đã thu âm giọng đọc rõ ràng của em! Hãy bấm "Nghe lại giọng em" để tự kiểm tra âm ${item.sound} nhé.`);
+            } else {
+              if (fb) {
+                fb.className = `feedback-box is-visible is-error`;
+                fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Không nhận được tín hiệu nhận diện giọng nói.</strong><div>Nếu trình duyệt hoặc thiết bị không hỗ trợ/chặn Micro, em hãy dùng phần Kiểm tra dự phòng ngay bên dưới nhé!</div></div>`;
+                if (window.lucide) window.lucide.createIcons();
+              }
+              if (fallbackBox) fallbackBox.classList.remove(`is-hidden`);
+            }
+          };
+
+          rec.onend = () => {
+            if (!handled) {
+              if (recorder && recorder.state === `recording`) recorder.stop();
+              stopMicVisuals();
+              if (gotStream && peakEnergy > 14) {
+                markMicWordPassed(idx, `Đã thu âm giọng đọc của em! Em hãy nghe lại để tự kiểm tra âm ${item.sound} nhé.`);
+              } else if (fb) {
+                fb.className = `feedback-box is-visible is-error`;
+                fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Chưa nghe rõ tiếng đọc của em!</strong><div>Em hãy nói to hơn vào micro hoặc dùng Kiểm tra dự phòng bên dưới nếu thiết bị không có micro.</div></div>`;
+                if (fallbackBox) fallbackBox.classList.remove(`is-hidden`);
+                if (window.lucide) window.lucide.createIcons();
+              }
+            }
+          };
+
+          rec.start();
+          return;
+        } catch (srErr) {
+          // Fall through to volume-check / fallback
+        }
+      }
+
+      // If browser has getUserMedia without SpeechRecognition (e.g. Firefox)
+      if (gotStream) {
+        setTimeout(() => {
+          if (recorder && recorder.state === `recording`) recorder.stop();
+          stopMicVisuals();
+          if (peakEnergy > 12) {
+            markMicWordPassed(idx, `Đã ghi âm thành công giọng đọc của em! Em bấm "Nghe lại giọng em" để đối chiếu với phát âm mẫu nhé.`);
+          } else {
+            playWrongSound();
+            if (fb) {
+              fb.className = `feedback-box is-visible is-error`;
+              fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Micro chưa thu được âm lượng đủ lớn.</strong><div>Em hãy thử đọc to hơn hoặc sử dụng Kiểm tra dự phòng bên dưới.</div></div>`;
+            }
+            if (fallbackBox) fallbackBox.classList.remove(`is-hidden`);
+            if (window.lucide) window.lucide.createIcons();
+          }
+        }, 2300);
+      } else {
+        stopMicVisuals();
+        playWrongSound();
+        if (fb) {
+          fb.className = `feedback-box is-visible is-error`;
+          fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Thiết bị chưa cấp quyền Micro.</strong><div>Em hãy nghe phát âm mẫu, tự đọc to 2 lần và trả lời câu hỏi kiểm tra âm bên dưới để mở khóa từ tiếp theo!</div></div>`;
+        }
+        if (fallbackBox) fallbackBox.classList.remove(`is-hidden`);
+        if (window.lucide) window.lucide.createIcons();
+      }
+    }
+
+    function playBackRecording() {
+      if (!lastRecordedAudioUrl) return;
+      const audio = new Audio(lastRecordedAudioUrl);
+      audio.play().catch(() => {});
+    }
+
+    function verifyMicFallback(chosenSound) {
+      const idx = appState.pronMicIndex;
+      const item = PRON_MIC_WORDS[idx];
+      if (chosenSound === item.sound) {
+        markMicWordPassed(idx, `Đúng rồi! Từ "${item.word}" chứa âm ${item.sound}.`);
+      } else {
+        playWrongSound();
+        const fb = document.getElementById(`mic-feedback`);
+        if (fb) {
+          fb.className = `feedback-box is-visible is-error`;
+          fb.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i><div><strong>Chưa đúng!</strong><div>Gợi ý: ${escapeHtml(item.tip)}</div></div>`;
+          if (window.lucide) window.lucide.createIcons();
+        }
+      }
+    }
+
+    function markMicWordPassed(idx, msg) {
+      playCorrectBell();
+      runtimeSolved.pronMic = true;
+      if (!appState.pronMicPassed.includes(idx)) {
+        appState.pronMicPassed.push(idx);
+      }
+      const fb = document.getElementById(`mic-feedback`);
+      const nextBtn = document.getElementById(`mic-next-btn`);
+      const recBtn = document.getElementById(`mic-record-btn`);
+      const fallbackBox = document.getElementById(`mic-fallback-box`);
+      if (recBtn) recBtn.disabled = true;
+      if (fallbackBox) fallbackBox.classList.add(`is-hidden`);
+      if (nextBtn) nextBtn.disabled = false;
+      if (fb) {
+        fb.className = `feedback-box is-visible is-success`;
+        fb.innerHTML = `<i data-lucide="sparkles" aria-hidden="true"></i><div><strong>Hoàn thành xuất sắc!</strong><div>${escapeHtml(msg)}</div></div>`;
+      }
+      recomputeUnlocks();
+      updateHeaderProgress();
+      saveAppState();
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function prevMicWord() {
+      if (appState.pronMicIndex > 0) {
+        stopMicVisuals();
+        appState.pronMicIndex -= 1;
+        runtimeSolved.pronMic = false;
+        saveAppState();
+        renderMicStudio();
+      }
+    }
+
+    function nextMicWord() {
+      const idx = appState.pronMicIndex;
+      if (!appState.pronMicPassed.includes(idx)) return;
+      stopMicVisuals();
+      if (idx < PRON_MIC_WORDS.length - 1) {
+        appState.pronMicIndex += 1;
+        runtimeSolved.pronMic = false;
+        saveAppState();
+        renderMicStudio();
+      } else {
+        switchPronTab(`quiz`);
+      }
+    }
+
+    /* =========================================================================
+       STAGE 5: CERTIFICATE EXPORT
+       ========================================================================= */
+    function downloadCertificateReport() {
+      const name = appState.studentName.trim() || `Học sinh lớp 6`;
+      const content = [
+        `=== PHIẾU KẾT QUẢ BÀI TẬP VỀ NHÀ UNIT 7: TELEVISION ===`,
+        `Giáo viên: Cô Ms Thảo · Chủ đề: Giáng Sinh An Lành`,
+        `Học sinh: ${name}`,
+        `----------------------------------------------------------`,
+        `1. Từ vựng Unit 7: ${appState.vocabPassed.length}/${VOCAB_QUIZ.length} câu hoàn thành`,
+        `2. Phát âm Micro (/θ/ & /ð/): ${appState.pronMicPassed.length}/${PRON_MIC_WORDS.length} từ đạt chuẩn`,
+        `3. Trắc nghiệm Âm & Trọng âm: ${appState.pronQuizPassed.length}/${PRON_QUIZ.length} câu hoàn thành`,
+        `4. Thực hành Liên từ (and, but, so): ${appState.conjPassed.length}/${CONJ_QUIZ.length} câu hoàn thành`,
+        `5. Thực hành Từ để hỏi (Wh-words): ${appState.whPassed.length}/${WH_QUIZ.length} câu hoàn thành`,
+        `----------------------------------------------------------`,
+        `Chúc mừng ${name} đã hoàn thành xuất sắc nhiệm vụ Giáng sinh Unit 7!`
+      ].join(`\n`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `KetQua_Unit7_Television_MsThao.txt`
+        });
+      }
+    }
+
+    /* =========================================================================
+       UTILITIES & MASTER RENDER
+       ========================================================================= */
+    function escapeHtml(str) {
+      return String(str || ``)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function escapeAttr(str) {
+      return String(str || ``)
+        .replace(/\\/g, `\\\\`)
+        .replace(/'/g, `\\'`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function formatPromptHtml(str) {
+      // Preserve safe <u>...</u> tags from source prompts while escaping other text
+      const parts = String(str || ``).split(/(<u>.*?<\/u>)/g);
+      return parts.map((p) => {
+        if (p.startsWith(`<u>`) && p.endsWith(`</u>`)) {
+          return `<u>${escapeHtml(p.slice(3, -4))}</u>`;
+        }
+        return escapeHtml(p).replace(/\n/g, `<br>`);
+      }).join(``);
+    }
+
+    function renderAll() {
+      updateHeaderProgress();
+      renderStageVisibility();
+      switchVocabTab(appState.vocabTab || `study`);
+      renderVocabGrid();
+      renderQuiz(getQuizConfig(`vocab`));
+      switchPronTab(appState.pronTab || `mic`);
+      renderMicStudio();
+      renderQuiz(getQuizConfig(`pronQuiz`));
+      renderQuiz(getQuizConfig(`conj`));
+      renderQuiz(getQuizConfig(`wh`));
+    }
+
+    document.addEventListener(`DOMContentLoaded`, loadAndBoot);
+  </script>
+</body>
+</html>
